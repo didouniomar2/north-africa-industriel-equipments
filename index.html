@@ -1,0 +1,2605 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAIE — North Africa Industrial Equipment | Solutions Industrielles & Magasin</title>
+  <meta name="description" content="North Africa Industrial Equipment (NAIE) — Distribution, magasin de stock réel et maintenance d'équipements industriels en Tunisie : compresseurs d'air, groupes électrogènes, chariots élévateurs, traitement de l'eau, machines-outils et maîtrise de l'énergie." />
+  <meta name="keywords" content="NAIE, North Africa Industrial Equipment, équipements industriels Tunisie, Ezzahra, compresseurs d'air, groupes électrogènes, chariots élévateurs, traitement de l'eau, machines-outils, maintenance industrielle" />
+  <meta property="og:title" content="NAIE — North Africa Industrial Equipment" />
+  <meta property="og:description" content="Solutions Industrielles, Équipements & Maintenance en Tunisie. Consultez notre magasin en stock réel et demandez votre devis." />
+  <meta property="og:url" content="http://www.naie-tn.com/" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            naieNavy: {
+              950: '#051526',
+              900: '#0A2540',
+              800: '#103458',
+              700: '#194775',
+            },
+            naieCyan: {
+              600: '#008CA6',
+              500: '#00A8C6',
+              400: '#0EA5E9',
+              50: '#F0F9FF',
+            },
+            naieGold: {
+              500: '#D49B1A',
+              400: '#F7D348',
+            },
+            naieCrimson: {
+              600: '#B51D29',
+            }
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    .industrial-grid {
+      background-size: 32px 32px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fadeSlide {
+      animation: fadeSlide 0.24s ease-out forwards;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #F1F5F9; }
+    ::-webkit-scrollbar-thumb { background: #94A3B8; border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-naieCyan-500 selection:text-white">
+
+  <!-- ==================== TOP CORPORATE UTILITY BAR ==================== -->
+  <div class="bg-naieNavy-950 text-slate-300 text-xs border-b border-naieNavy-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-naieCyan-400 shrink-0"></i>
+          <span>GP1 KM13 Imm. Salle des Fêtes LYNDA, Ezzahra 2034, Tunisie</span>
+        </span>
+        <a href="tel:+21699330726" class="inline-flex items-center gap-1 hover:text-naieCyan-400 transition-colors">
+          <i data-lucide="smartphone" class="w-3.5 h-3.5 text-naieCyan-400 shrink-0"></i>
+          <span>GSM: +216 99 330 726</span>
+        </a>
+        <a href="mailto:hdtc2010@gmail.com" class="hidden md:inline-flex items-center gap-1 hover:text-naieCyan-400 transition-colors">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-naieCyan-400 shrink-0"></i>
+          <span>hdtc2010@gmail.com</span>
+        </a>
+        <a href="https://wa.me/21699330726" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 font-bold transition-colors">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5 shrink-0"></i>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-3 ml-auto">
+        <a href="http://www.naie-tn.com/" target="_blank" rel="noopener noreferrer" class="hidden xl:inline-flex items-center gap-1 text-slate-400 hover:text-naieCyan-400 transition-colors">
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-naieCyan-400"></i>
+          <span>www.naie-tn.com</span>
+        </a>
+
+        <!-- Bilingual Switcher FR / EN -->
+        <div class="flex items-center bg-naieNavy-800 rounded-lg p-0.5 border border-naieNavy-700" role="group" aria-label="Language switcher">
+          <button id="btn-fr" type="button" onclick="switchLang('fr')" class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-naieCyan-500 text-white transition-colors cursor-pointer">
+            FR
+          </button>
+          <button id="btn-en" type="button" onclick="switchLang('en')" class="px-2.5 py-0.5 rounded-md text-xs font-bold text-slate-300 hover:text-white transition-colors cursor-pointer">
+            EN
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY GLASSMORPHISM HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-2xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-3">
+
+        <!-- Official NAIE Emblem SVG + Brand Title -->
+        <a href="#accueil" onclick="closePortal()" class="flex items-center gap-3 group shrink-0">
+          <div class="w-16 h-11 shrink-0 transition-transform duration-200 group-hover:scale-105">
+            <svg viewBox="0 0 240 150" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="NAIE Official Logo">
+              <defs>
+                <clipPath id="naie-oval-nav">
+                  <ellipse cx="120" cy="75" rx="114" ry="70" />
+                </clipPath>
+                <linearGradient id="naie-gold-nav" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#f7d348" />
+                  <stop offset="100%" stop-color="#d49b1a" />
+                </linearGradient>
+              </defs>
+              <g clip-path="url(#naie-oval-nav)">
+                <rect x="0" y="0" width="240" height="85" fill="url(#naie-gold-nav)" />
+                <rect x="0" y="65" width="240" height="85" fill="#0A2540" />
+                <path d="M -10 68 Q 20 48, 50 68 T 110 68 T 170 68 T 230 68 L 250 68 L 250 96 L -10 96 Z" fill="#ffffff" />
+                <path d="M -10 76 Q 20 56, 50 76 T 110 76 T 170 76 T 230 76 L 250 76 L 250 104 L -10 104 Z" fill="#0A2540" />
+                <path d="M -10 85 Q 20 65, 50 85 T 110 85 T 170 85 T 230 85 L 250 85 L 250 112 L -10 112 Z" fill="#ffffff" />
+                <path d="M -10 93 Q 20 73, 50 93 T 110 93 T 170 93 T 230 93 L 250 93 L 250 155 L -10 155 Z" fill="#0A2540" />
+                <g fill="#b51d29" stroke="#5e0d14" stroke-width="1.2" stroke-linejoin="round">
+                  <path d="M 38 124 L 47 96 L 56 96 L 67 115 L 67 124 L 59 124 L 51 109 L 46 124 Z" />
+                  <path d="M 62 124 L 136 36 L 128 32 L 154 20 L 147 45 L 140 40 L 69 124 Z" />
+                  <path d="M 80 124 L 97 96 L 107 96 L 114 124 L 105 124 L 103 117 L 91 117 L 87 124 Z M 94 111 L 102 111 L 100 102 Z" />
+                  <path d="M 121 124 L 129 96 L 138 96 L 130 124 Z" />
+                  <path d="M 139 124 L 147 96 L 176 96 L 174 102 L 154 102 L 152 107 L 170 107 L 168 113 L 150 113 L 148 118 L 169 118 L 167 124 Z" />
+                </g>
+              </g>
+              <ellipse cx="120" cy="75" rx="114" ry="70" fill="none" stroke="#c89624" stroke-width="2.5" />
+            </svg>
+          </div>
+          <div>
+            <div class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-naieNavy-900 leading-none">
+              NAIE
+            </div>
+            <div class="text-[10px] sm:text-[11px] font-semibold tracking-wider text-slate-600 uppercase mt-1">
+              North Africa Industrial Equipment
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Primary Navigation -->
+        <nav class="hidden lg:flex items-center gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200">
+          <a href="#accueil" onclick="closePortal()" class="px-3 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:bg-white hover:text-naieNavy-900 transition-all" data-i18n="nav_home">Accueil</a>
+          <a href="#divisions" onclick="closePortal()" class="px-3 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:bg-white hover:text-naieNavy-900 transition-all" data-i18n="nav_divisions">Divisions</a>
+          <a href="#magasin" onclick="closePortal()" class="px-3 py-2 rounded-lg text-xs font-bold text-naieCyan-600 bg-white shadow-2xs hover:bg-naieCyan-50 transition-all inline-flex items-center gap-1.5">
+            <i data-lucide="package-check" class="w-3.5 h-3.5"></i>
+            <span data-i18n="nav_magasin">Magasin (Stock Réel)</span>
+          </a>
+          <a href="#references" onclick="closePortal()" class="px-3 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:bg-white hover:text-naieNavy-900 transition-all" data-i18n="nav_clients">Clients & Références</a>
+          <a href="#contact" onclick="closePortal()" class="px-3 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:bg-white hover:text-naieNavy-900 transition-all" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <!-- Portal Switchers & RFQ Cart Trigger -->
+        <div class="flex items-center gap-2">
+          <!-- Client Space Trigger -->
+          <button type="button" onclick="openPortal('client')" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-naieCyan-50 text-naieNavy-900 border border-slate-200 hover:border-naieCyan-400 transition-colors cursor-pointer">
+            <i data-lucide="user-check" class="w-3.5 h-3.5 text-naieCyan-600"></i>
+            <span data-i18n="nav_client_space">Espace Client</span>
+          </button>
+
+          <!-- RFQ Quote Cart Button -->
+          <button type="button" onclick="toggleRfqDrawer(true)" class="relative inline-flex items-center gap-1.5 bg-naieCyan-600 hover:bg-naieCyan-500 text-white text-xs font-bold px-3.5 py-2.5 rounded-xl shadow-xs transition-colors cursor-pointer">
+            <i data-lucide="clipboard-list" class="w-4 h-4"></i>
+            <span class="hidden md:inline" data-i18n="nav_rfq">Devis</span>
+            <span id="rfq-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-naieNavy-950 text-naieGold-400 text-[11px] font-extrabold">0</span>
+          </button>
+
+          <!-- Mobile Menu Toggle -->
+          <button type="button" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 cursor-pointer" aria-label="Menu">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-2 shadow-lg">
+      <a href="#accueil" onclick="toggleMobileMenu(); closePortal()" class="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_home">Accueil</a>
+      <a href="#divisions" onclick="toggleMobileMenu(); closePortal()" class="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_divisions">Divisions</a>
+      <a href="#magasin" onclick="toggleMobileMenu(); closePortal()" class="block px-3 py-2 rounded-lg text-sm font-bold text-naieCyan-600 bg-naieCyan-50" data-i18n="nav_magasin">Magasin (Stock Réel)</a>
+      <a href="#references" onclick="toggleMobileMenu(); closePortal()" class="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_clients">Clients & Références</a>
+      <a href="#contact" onclick="toggleMobileMenu(); closePortal()" class="block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100" data-i18n="nav_contact">Contact</a>
+      <div class="grid grid-cols-2 gap-2 pt-2 border-t border-slate-100">
+        <button type="button" onclick="toggleMobileMenu(); openPortal('client')" class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-slate-100 text-naieNavy-900 text-xs font-bold">
+          <i data-lucide="user-check" class="w-4 h-4 text-naieCyan-600"></i>
+          <span data-i18n="nav_client_space">Espace Client</span>
+        </button>
+        <a href="https://wa.me/21699330726" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-600 text-white text-xs font-bold">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== PORTAL OVERLAY (ESPACE CLIENT & ESPACE DIRECTEUR) ==================== -->
+  <div id="portal-overlay" class="hidden fixed inset-0 z-50 bg-naieNavy-950/80 backdrop-blur-xs overflow-y-auto p-3 sm:p-6">
+    <div class="max-w-6xl mx-auto bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden my-4 animate-fadeSlide">
+
+      <!-- Portal Header Tabs -->
+      <div class="bg-naieNavy-900 text-white px-5 py-4 flex flex-wrap items-center justify-between gap-3 border-b border-naieNavy-800">
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="flex bg-naieNavy-800 p-1 rounded-xl border border-naieNavy-700">
+            <button id="tab-client-portal" type="button" onclick="switchPortalTab('client')" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer inline-flex items-center gap-1.5">
+              <i data-lucide="user-check" class="w-3.5 h-3.5"></i>
+              <span data-i18n="nav_client_space">Espace Client</span>
+            </button>
+            <button id="tab-manager-portal" type="button" onclick="switchPortalTab('manager')" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer inline-flex items-center gap-1.5">
+              <i data-lucide="shield" class="w-3.5 h-3.5"></i>
+              <span data-i18n="mgr_tab_title">Espace Directeur (Stock)</span>
+            </button>
+          </div>
+        </div>
+
+        <button type="button" onclick="closePortal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-naieNavy-800 hover:bg-naieCrimson-600 text-slate-200 hover:text-white text-xs font-semibold transition-colors cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+          <span data-i18n="btn_close">Fermer</span>
+        </button>
+      </div>
+
+      <!-- ==================== 1. ESPACE CLIENT (B2B CUSTOMER PORTAL) ==================== -->
+      <div id="view-client-portal" class="p-5 sm:p-8 space-y-6">
+        <!-- Editable Company Profile Bar -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-naieCyan-600" data-i18n="client_portal_eyebrow">Portail B2B Client NAIE</span>
+              <h2 id="client-welcome-title" class="font-display text-xl sm:text-2xl font-extrabold text-naieNavy-900 mt-0.5">
+                Espace Client — Profil & Suivi Opérationnel
+              </h2>
+            </div>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold self-start">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span data-i18n="client_profile_saved">Profil enregistré automatiquement</span>
+            </span>
+          </div>
+
+          <form onsubmit="saveClientProfile(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2 border-t border-slate-200">
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1" data-i18n="profile_company">Société</label>
+              <input id="prof-company" type="text" required placeholder="Nom de votre entreprise" class="w-full px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-naieCyan-500" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1" data-i18n="profile_contact">Contact Principal</label>
+              <input id="prof-contact" type="text" required placeholder="Nom & Prénom" class="w-full px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-naieCyan-500" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1" data-i18n="profile_sector">Secteur d'activité</label>
+              <select id="prof-sector" class="w-full px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-naieCyan-500">
+                <option value="Industrie & Énergie">Industrie & Énergie</option>
+                <option value="Logistique & Stockage">Logistique & Stockage</option>
+                <option value="Eau & Environnement">Eau & Environnement</option>
+                <option value="Fabrication & Montage">Fabrication & Montage</option>
+                <option value="Agroalimentaire & Pharmaceutique">Agroalimentaire & Pharmaceutique</option>
+              </select>
+            </div>
+            <div class="flex items-end">
+              <button type="submit" class="w-full py-2 px-4 rounded-xl bg-naieCyan-600 hover:bg-naieCyan-500 text-white text-xs font-bold transition-colors inline-flex items-center justify-center gap-1.5 cursor-pointer">
+                <i data-lucide="save" class="w-3.5 h-3.5"></i>
+                <span data-i18n="btn_save_profile">Mettre à jour le profil</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Client Portal Sub-Tabs: RFQ Tracking vs SAV Maintenance -->
+        <div class="flex flex-wrap items-center gap-2 border-b border-slate-200 pb-3">
+          <button id="client-subtab-rfq" type="button" onclick="switchClientSubtab('rfq')" class="px-4 py-2 rounded-xl text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer inline-flex items-center gap-2">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-naieCyan-400"></i>
+            <span data-i18n="client_tab_rfq">Suivi des Demandes de Devis (RFQ)</span>
+            <span id="badge-client-rfq-count" class="px-1.5 py-0.5 rounded-full bg-naieCyan-600 text-white text-[10px]">0</span>
+          </button>
+
+          <button id="client-subtab-sav" type="button" onclick="switchClientSubtab('sav')" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer inline-flex items-center gap-2">
+            <i data-lucide="wrench" class="w-3.5 h-3.5 text-naieCyan-600"></i>
+            <span data-i18n="client_tab_sav">Assistance & Maintenance (SAV)</span>
+            <span id="badge-client-sav-count" class="px-1.5 py-0.5 rounded-full bg-slate-300 text-slate-800 text-[10px]">0</span>
+          </button>
+        </div>
+
+        <!-- Sub-view 1: Suivi des Demandes de Devis (RFQ) -->
+        <div id="client-panel-rfq" class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <p class="text-xs text-slate-600" data-i18n="client_rfq_desc">
+              Historique complet de vos demandes de devis soumises depuis le Magasin NAIE.
+            </p>
+            <button type="button" onclick="closePortal(); document.getElementById('magasin').scrollIntoView({behavior:'smooth'})" class="px-3.5 py-2 rounded-xl bg-naieCyan-50 hover:bg-naieCyan-600 text-naieCyan-600 hover:text-white border border-sky-200 text-xs font-bold transition-colors cursor-pointer inline-flex items-center gap-1.5">
+              <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+              <span data-i18n="btn_new_rfq_from_store">Nouveau Devis depuis le Magasin</span>
+            </button>
+          </div>
+
+          <div class="overflow-x-auto border border-slate-200 rounded-xl">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr class="bg-slate-100 text-slate-600 uppercase tracking-wider border-b border-slate-200">
+                  <th class="py-3 px-4 font-bold">Réf. Devis</th>
+                  <th class="py-3 px-4 font-bold">Date</th>
+                  <th class="py-3 px-4 font-bold">Société</th>
+                  <th class="py-3 px-4 font-bold">Équipements & Quantités</th>
+                  <th class="py-3 px-4 font-bold">Statut</th>
+                </tr>
+              </thead>
+              <tbody id="client-rfq-tbody" class="divide-y divide-slate-200">
+                <!-- Populated dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Sub-view 2: Assistance & Maintenance (SAV) -->
+        <div id="client-panel-sav" class="hidden grid lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
+            <div class="flex items-center gap-2.5 pb-3 border-b border-slate-200">
+              <div class="w-9 h-9 rounded-xl bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center border border-sky-200">
+                <i data-lucide="wrench" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-base text-naieNavy-900" data-i18n="sav_form_title">Demande d'Intervention / SAV</h3>
+                <p class="text-xs text-slate-500" data-i18n="sav_form_sub">Équipe technique NAIE mobile sur toute la Tunisie</p>
+              </div>
+            </div>
+
+            <form onsubmit="submitSavTicket(event)" class="space-y-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="sav_domain_label">Division / Équipement concerné</label>
+                <select id="sav-domain" class="w-full px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-naieCyan-500">
+                  <option value="Compresseurs d'Air et Sécheurs d'Air">1. Compresseurs d'Air et Sécheurs d'Air</option>
+                  <option value="Moteurs et Groupes Électrogènes">2. Moteurs et Groupes Électrogènes</option>
+                  <option value="Chariots Élévateurs et Magasinage">3. Chariots Élévateurs et Magasinage</option>
+                  <option value="Traitement de l'Eau">4. Traitement de l'Eau</option>
+                  <option value="Machines à Outils et Assemblage">5. Machines à Outils et Assemblage</option>
+                  <option value="Maîtrise de l'Énergie">6. Maîtrise de l'Énergie</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="sav_urgency_label">Niveau d'urgence</label>
+                <select id="sav-urgency" class="w-full px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-naieCyan-500">
+                  <option value="Maintenance Préventive">Maintenance Préventive</option>
+                  <option value="Intervention Technique (48h)">Intervention Technique (48h)</option>
+                  <option value="Arrêt Production (Urgence Immédiate)">Arrêt Production (Urgence Immédiate)</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="sav_notes_label">Description technique & localisation du site</label>
+                <textarea id="sav-notes" rows="3" required placeholder="Référence machine, symptôme constaté, zone industrielle..." class="w-full px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-naieCyan-500"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-naieNavy-900 hover:bg-naieCyan-600 text-white text-xs font-bold transition-colors inline-flex items-center justify-center gap-1.5 cursor-pointer">
+                <i data-lucide="send" class="w-3.5 h-3.5"></i>
+                <span data-i18n="sav_submit_btn">Enregistrer le ticket SAV</span>
+              </button>
+
+              <a href="https://wa.me/21699330726?text=Bonjour%20NAIE%2C%20j%27ai%20besoin%20d%27une%20assistance%20SAV." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-colors inline-flex items-center justify-center gap-1.5">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                <span data-i18n="sav_wa_btn">Contacter SAV sur WhatsApp</span>
+              </a>
+            </form>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="overflow-x-auto border border-slate-200 rounded-xl">
+              <table class="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr class="bg-slate-100 text-slate-600 uppercase tracking-wider border-b border-slate-200">
+                    <th class="py-3 px-4 font-bold">Ticket</th>
+                    <th class="py-3 px-4 font-bold">Division & Urgence</th>
+                    <th class="py-3 px-4 font-bold">Détails</th>
+                    <th class="py-3 px-4 font-bold">Statut</th>
+                  </tr>
+                </thead>
+                <tbody id="client-sav-tbody" class="divide-y divide-slate-200">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 2. ESPACE DIRECTEUR (MANAGER STOCK & OPERATIONS) ==================== -->
+      <div id="view-manager-portal" class="hidden p-5 sm:p-8">
+        <!-- Clean Security PIN Lock Screen -->
+        <div id="manager-lock-screen" class="max-w-md mx-auto py-10 text-center space-y-5">
+          <div class="w-16 h-16 rounded-2xl bg-naieNavy-900 text-naieGold-400 flex items-center justify-center mx-auto shadow-lg border border-naieNavy-700">
+            <i data-lucide="shield-check" class="w-8 h-8"></i>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-naieCyan-600">Direction Générale • NAIE</span>
+            <h2 class="font-display text-2xl font-extrabold text-naieNavy-900 mt-1" data-i18n="mgr_lock_title">Accès Directeur — Gestion du Stock</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1.5" data-i18n="mgr_lock_desc">
+              Veuillez saisir votre code PIN confidentiel pour piloter le stock réel du magasin et superviser les demandes clients.
+            </p>
+          </div>
+
+          <form onsubmit="unlockManagerPortal(event)" class="bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-4 text-left shadow-2xs">
+            <div>
+              <label for="manager-pin-input" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5" data-i18n="mgr_pin_label">Code PIN Directeur</label>
+              <div class="flex gap-2">
+                <input id="manager-pin-input" type="password" inputmode="numeric" maxlength="6" required placeholder="••••" class="flex-1 px-4 py-2.5 bg-white border border-slate-300 rounded-xl text-base font-bold tracking-widest focus:outline-none focus:ring-2 focus:ring-naieCyan-500" />
+                <button type="submit" class="px-5 py-2.5 rounded-xl bg-naieNavy-900 hover:bg-naieCyan-600 text-white text-xs font-bold transition-colors cursor-pointer" data-i18n="mgr_unlock_btn">
+                  Connexion
+                </button>
+              </div>
+            </div>
+            <p id="manager-pin-error" class="hidden text-xs font-semibold text-naieCrimson-600"></p>
+          </form>
+        </div>
+
+        <!-- Authenticated Manager Operations Dashboard -->
+        <div id="manager-dashboard-content" class="hidden space-y-6">
+          <!-- Top Bar with Logout -->
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
+                Session Directeur Active • Synchronisation Stock Réel
+              </span>
+              <h2 class="font-display text-xl sm:text-2xl font-extrabold text-naieNavy-900 mt-1" data-i18n="mgr_dash_title">
+                Tableau de Bord Stock & Opérations NAIE
+              </h2>
+            </div>
+
+            <button type="button" onclick="logoutManagerPortal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-naieCrimson-600 text-slate-700 hover:text-white border border-slate-200 text-xs font-bold transition-colors cursor-pointer">
+              <i data-lucide="log-out" class="w-3.5 h-3.5"></i>
+              <span data-i18n="btn_logout">Verrouiller / Déconnexion</span>
+            </button>
+          </div>
+
+          <!-- 4 KPI Summary Cards -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+              <div class="text-xs font-semibold text-slate-500" data-i18n="kpi_refs">Total Références</div>
+              <div id="kpi-total-refs" class="font-display text-2xl sm:text-3xl font-extrabold text-naieNavy-900 mt-1">0</div>
+            </div>
+            <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-4">
+              <div class="text-xs font-semibold text-emerald-700" data-i18n="kpi_units">Unités en Stock Réel</div>
+              <div id="kpi-total-units" class="font-display text-2xl sm:text-3xl font-extrabold text-emerald-900 mt-1">0</div>
+            </div>
+            <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-4">
+              <div class="text-xs font-semibold text-amber-700" data-i18n="kpi_low">Articles en Rupture / Sur Commande</div>
+              <div id="kpi-out-stock" class="font-display text-2xl sm:text-3xl font-extrabold text-amber-900 mt-1">0</div>
+            </div>
+            <div class="bg-naieCyan-50 border border-sky-200 rounded-2xl p-4">
+              <div class="text-xs font-semibold text-naieCyan-600" data-i18n="kpi_inquiries">Demandes RFQ & SAV actives</div>
+              <div id="kpi-total-reqs" class="font-display text-2xl sm:text-3xl font-extrabold text-naieNavy-900 mt-1">0</div>
+            </div>
+          </div>
+
+          <!-- Manager Navigation Sub-Tabs: Inventory Management vs Client RFQs & SAV -->
+          <div class="flex flex-wrap items-center gap-2 border-b border-slate-200 pb-3">
+            <button id="mgr-subtab-stock" type="button" onclick="switchManagerSubtab('stock')" class="px-4 py-2 rounded-xl text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer inline-flex items-center gap-2">
+              <i data-lucide="boxes" class="w-3.5 h-3.5 text-naieCyan-400"></i>
+              <span data-i18n="mgr_tab_inventory">Gestion du Stock & Catalogue Magasin</span>
+            </button>
+            <button id="mgr-subtab-ops" type="button" onclick="switchManagerSubtab('ops')" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer inline-flex items-center gap-2">
+              <i data-lucide="inbox" class="w-3.5 h-3.5 text-naieCyan-600"></i>
+              <span data-i18n="mgr_tab_requests">Demandes Clients (RFQ & SAV)</span>
+            </button>
+          </div>
+
+          <!-- Sub-Panel A: Live Inventory Management & Add Equipment -->
+          <div id="mgr-panel-stock" class="space-y-6">
+            <!-- Add New Equipment to Real Stock Form -->
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h3 class="font-display font-bold text-sm sm:text-base text-naieNavy-900 inline-flex items-center gap-2">
+                <i data-lucide="plus-circle" class="w-4 h-4 text-naieCyan-600"></i>
+                <span data-i18n="mgr_add_title">Ajouter un Équipement au Stock</span>
+              </h3>
+
+              <form onsubmit="addNewStockProduct(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3">
+                <input id="new-prod-sku" type="text" required placeholder="Réf. SKU (ex: NAIE-CP-30)" class="px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+                <input id="new-prod-series" type="text" required placeholder="Marque / Série (ex: Série ProAir)" class="px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+                <select id="new-prod-domain" class="px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl">
+                  <option value="d1">1. Compresseurs & Sécheurs</option>
+                  <option value="d2">2. Moteurs & Groupes Électrogènes</option>
+                  <option value="d3">3. Chariots & Magasinage</option>
+                  <option value="d4">4. Traitement de l'Eau</option>
+                  <option value="d5">5. Machines-Outils & Assemblage</option>
+                  <option value="d6">6. Énergie & Environnement</option>
+                </select>
+                <input id="new-prod-qty" type="number" min="0" value="2" required placeholder="Quantité initiale" class="px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+                <select id="new-prod-vis" class="px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl">
+                  <option value="PUBLIC">Public (Visible client)</option>
+                  <option value="PRIVATE">Privé (Masqué client)</option>
+                </select>
+                <input id="new-prod-name-fr" type="text" required placeholder="Nom Équipement (FR) *" class="px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+                <input id="new-prod-name-en" type="text" required placeholder="Equipment Name (EN) *" class="sm:col-span-2 px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+                <input id="new-prod-specs-fr" type="text" required placeholder="Spécifications techniques (FR) *" class="sm:col-span-2 px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+                <input id="new-prod-specs-en" type="text" required placeholder="Technical specifications (EN) *" class="sm:col-span-2 px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+                <div class="sm:col-span-2 lg:col-span-6 flex justify-end">
+                  <button type="submit" class="px-5 py-2.5 rounded-xl bg-naieCyan-600 hover:bg-naieCyan-500 text-white text-xs font-bold transition-colors inline-flex items-center gap-1.5 cursor-pointer">
+                    <i data-lucide="plus" class="w-4 h-4"></i>
+                    <span data-i18n="mgr_add_btn">Publier dans le Stock & Magasin</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Searchable & Filterable Inventory Table -->
+            <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-2xs">
+              <div class="px-5 py-3.5 bg-slate-50 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <h3 class="font-display font-bold text-sm sm:text-base text-naieNavy-900" data-i18n="mgr_table_title">
+                  Inventaire Réel du Magasin (Mise à jour instantanée)
+                </h3>
+                <div class="flex flex-wrap items-center gap-2">
+                  <input id="mgr-stock-search" type="text" oninput="renderManagerDashboard()" placeholder="Filtrer SKU ou nom..." class="px-3 py-1.5 text-xs bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-naieCyan-500" />
+                  <select id="mgr-stock-domain-filter" onchange="renderManagerDashboard()" class="px-3 py-1.5 text-xs bg-white border border-slate-300 rounded-lg">
+                    <option value="all">Toutes divisions</option>
+                    <option value="d1">Compresseurs & Sécheurs</option>
+                    <option value="d2">Moteurs & Groupes</option>
+                    <option value="d3">Chariots & Magasinage</option>
+                    <option value="d4">Traitement de l'Eau</option>
+                    <option value="d5">Machines-Outils</option>
+                    <option value="d6">Énergie & Environnement</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-xs">
+                  <thead>
+                    <tr class="bg-slate-100/80 text-slate-600 uppercase tracking-wider border-b border-slate-200">
+                      <th class="py-3 px-4 font-bold">SKU</th>
+                      <th class="py-3 px-4 font-bold" data-i18n="th_product">Équipement & Série</th>
+                      <th class="py-3 px-4 font-bold" data-i18n="th_domain">Division</th>
+                      <th class="py-3 px-4 font-bold" data-i18n="th_status">Statut Magasin</th>
+                      <th class="py-3 px-4 font-bold">Visibilité</th>
+                      <th class="py-3 px-4 font-bold text-center" data-i18n="th_qty">Quantité en Stock</th>
+                      <th class="py-3 px-4 font-bold text-right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="manager-stock-tbody" class="divide-y divide-slate-200">
+                    <!-- Dynamically populated -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-Panel B: Incoming RFQ & SAV Operations -->
+          <div id="mgr-panel-ops" class="hidden space-y-4">
+            <div class="overflow-x-auto border border-slate-200 rounded-2xl">
+              <table class="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr class="bg-slate-100 text-slate-600 uppercase tracking-wider border-b border-slate-200">
+                    <th class="py-3 px-4 font-bold">Réf.</th>
+                    <th class="py-3 px-4 font-bold">Type</th>
+                    <th class="py-3 px-4 font-bold">Client / Société</th>
+                    <th class="py-3 px-4 font-bold">Détails de la demande</th>
+                    <th class="py-3 px-4 font-bold">Statut Opérationnel</th>
+                  </tr>
+                </thead>
+                <tbody id="manager-ops-tbody" class="divide-y divide-slate-200">
+                  <!-- Dynamically populated -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="accueil" class="relative bg-naieNavy-900 text-white overflow-hidden">
+    <div class="absolute inset-0 industrial-grid pointer-events-none"></div>
+    <div class="absolute -top-24 right-0 w-96 h-96 rounded-full bg-naieCyan-500/15 blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-naieNavy-800 border border-naieCyan-400/30 text-naieCyan-400 text-xs font-semibold tracking-wide uppercase">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span data-i18n="hero_badge">Solutions Industrielles, Équipements & Maintenance</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white">
+            North Africa Industrial Equipment <span class="text-naieCyan-400">(NAIE)</span>
+          </h1>
+
+          <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="hero_desc">
+            North Africa Industrial Equipment (NAIE) est spécialisé dans la distribution et la maintenance d'équipements industriels, offrant des solutions adaptées aux besoins des professionnels. Notre force réside dans notre présence sur le terrain et notre implication directe auprès de nos clients.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#magasin" class="inline-flex items-center gap-2 bg-naieCyan-500 hover:bg-naieCyan-600 text-white font-bold text-sm px-5 py-3.5 rounded-xl shadow-md transition-colors">
+              <i data-lucide="package-search" class="w-4 h-4"></i>
+              <span data-i18n="hero_cta_magasin">Explorer le Magasin (Stock Réel)</span>
+            </a>
+            <a href="https://wa.me/21699330726?text=Bonjour%20NAIE%2C%20je%20souhaite%20des%20informations%20sur%20vos%20%C3%A9quipements%20industriels." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm px-5 py-3.5 rounded-xl shadow-md transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span data-i18n="hero_cta_wa">WhatsApp Direct (+216 99 330 726)</span>
+            </a>
+            <button type="button" onclick="openPortal('client')" class="inline-flex items-center gap-2 bg-naieNavy-800 hover:bg-naieNavy-700 text-white font-semibold text-sm px-5 py-3.5 rounded-xl border border-slate-600 transition-colors cursor-pointer">
+              <i data-lucide="user-check" class="w-4 h-4 text-naieCyan-400"></i>
+              <span data-i18n="nav_client_space">Espace Client</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 1-Click Division Filter Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-naieNavy-800/90 border border-slate-700/80 rounded-2xl p-5 shadow-xl">
+            <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-700">
+              <span class="text-xs font-bold uppercase tracking-wider text-naieCyan-400" data-i18n="hero_panel_title">Nos 6 Divisions Industrielles</span>
+              <span class="text-[11px] text-slate-400" data-i18n="hero_panel_hint">Filtrer le Magasin</span>
+            </div>
+
+            <div class="grid grid-cols-1 gap-2 text-xs sm:text-sm">
+              <button type="button" onclick="jumpToMagasinDomain('d1')" class="flex items-center justify-between p-2.5 rounded-xl bg-naieNavy-900/90 hover:bg-naieCyan-500/20 border border-slate-700/70 hover:border-naieCyan-400/50 text-left transition-all cursor-pointer group">
+                <span class="flex items-center gap-2.5 font-semibold text-slate-100">
+                  <i data-lucide="wind" class="w-4 h-4 text-naieCyan-400 shrink-0"></i>
+                  <span data-i18n="d1_title">Compresseurs d'Air et Sécheurs d'Air</span>
+                </span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-naieCyan-400 shrink-0"></i>
+              </button>
+
+              <button type="button" onclick="jumpToMagasinDomain('d2')" class="flex items-center justify-between p-2.5 rounded-xl bg-naieNavy-900/90 hover:bg-naieCyan-500/20 border border-slate-700/70 hover:border-naieCyan-400/50 text-left transition-all cursor-pointer group">
+                <span class="flex items-center gap-2.5 font-semibold text-slate-100">
+                  <i data-lucide="zap" class="w-4 h-4 text-naieCyan-400 shrink-0"></i>
+                  <span data-i18n="d2_title">Moteurs et Groupes Électrogènes</span>
+                </span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-naieCyan-400 shrink-0"></i>
+              </button>
+
+              <button type="button" onclick="jumpToMagasinDomain('d3')" class="flex items-center justify-between p-2.5 rounded-xl bg-naieNavy-900/90 hover:bg-naieCyan-500/20 border border-slate-700/70 hover:border-naieCyan-400/50 text-left transition-all cursor-pointer group">
+                <span class="flex items-center gap-2.5 font-semibold text-slate-100">
+                  <i data-lucide="truck" class="w-4 h-4 text-naieCyan-400 shrink-0"></i>
+                  <span data-i18n="d3_title">Chariots Élévateurs et Équipements de Magasinage</span>
+                </span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-naieCyan-400 shrink-0"></i>
+              </button>
+
+              <button type="button" onclick="jumpToMagasinDomain('d4')" class="flex items-center justify-between p-2.5 rounded-xl bg-naieNavy-900/90 hover:bg-naieCyan-500/20 border border-slate-700/70 hover:border-naieCyan-400/50 text-left transition-all cursor-pointer group">
+                <span class="flex items-center gap-2.5 font-semibold text-slate-100">
+                  <i data-lucide="droplets" class="w-4 h-4 text-naieCyan-400 shrink-0"></i>
+                  <span data-i18n="d4_title">Traitement de l'Eau</span>
+                </span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-naieCyan-400 shrink-0"></i>
+              </button>
+
+              <button type="button" onclick="jumpToMagasinDomain('d5')" class="flex items-center justify-between p-2.5 rounded-xl bg-naieNavy-900/90 hover:bg-naieCyan-500/20 border border-slate-700/70 hover:border-naieCyan-400/50 text-left transition-all cursor-pointer group">
+                <span class="flex items-center gap-2.5 font-semibold text-slate-100">
+                  <i data-lucide="wrench" class="w-4 h-4 text-naieCyan-400 shrink-0"></i>
+                  <span data-i18n="d5_title">Machines à Outils et Systèmes d'Assemblage</span>
+                </span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-naieCyan-400 shrink-0"></i>
+              </button>
+
+              <button type="button" onclick="jumpToMagasinDomain('d6')" class="flex items-center justify-between p-2.5 rounded-xl bg-naieNavy-900/90 hover:bg-naieCyan-500/20 border border-slate-700/70 hover:border-naieCyan-400/50 text-left transition-all cursor-pointer group">
+                <span class="flex items-center gap-2.5 font-semibold text-slate-100">
+                  <i data-lucide="leaf" class="w-4 h-4 text-naieCyan-400 shrink-0"></i>
+                  <span data-i18n="d6_title">Maîtrise de l'Énergie et Protection de l'Environnement</span>
+                </span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-slate-400 group-hover:text-naieCyan-400 shrink-0"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAGASIN — CATALOGUE DES ÉQUIPEMENTS & STOCK RÉEL ==================== -->
+  <section id="magasin" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-naieCyan-600" data-i18n="mag_eyebrow">Catalogue Officiel & Disponibilité</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-naieNavy-900 mt-1" data-i18n="mag_heading">
+            Magasin — Catalogue des Équipements & Stock Réel
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl" data-i18n="mag_subtitle">
+            Consultez la disponibilité en temps réel de nos équipements à notre dépôt d'Ezzahra et constituez votre demande de devis (RFQ).
+          </p>
+        </div>
+
+        <a href="https://wa.me/21699330726?text=Bonjour%20NAIE%2C%20je%20souhaite%20v%C3%A9rifier%20la%20disponibilit%C3%A9%20d%27un%20%C3%A9quipement." target="_blank" rel="noopener noreferrer" class="self-start md:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-colors">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>WhatsApp Direct</span>
+        </a>
+      </div>
+
+      <!-- Search Bar, Stock Filter & Division Pills -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+          <div class="md:col-span-6 relative">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="magasin-search" type="text" oninput="renderMagasin()" placeholder="Rechercher par nom d'équipement, référence SKU, série ou spécifications..." class="w-full pl-10 pr-4 py-2.5 bg-white border border-slate-300 rounded-xl text-sm text-naieNavy-900 focus:outline-none focus:ring-2 focus:ring-naieCyan-500" />
+          </div>
+
+          <div class="md:col-span-3">
+            <select id="magasin-stock-filter" onchange="renderMagasin()" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm font-medium text-naieNavy-900 focus:outline-none focus:ring-2 focus:ring-naieCyan-500">
+              <option value="all" data-i18n="filter_stock_all">Tous (Stock & Commande)</option>
+              <option value="in_stock" data-i18n="filter_stock_in">En Stock</option>
+              <option value="on_order" data-i18n="filter_stock_order">Sur Commande</option>
+            </select>
+          </div>
+
+          <div class="md:col-span-3 flex items-center justify-between md:justify-end gap-3 px-2">
+            <span id="magasin-count" class="text-xs font-bold text-slate-600">0 équipements</span>
+            <button type="button" onclick="resetMagasinFilters()" class="text-xs font-semibold text-naieCyan-600 hover:underline cursor-pointer" data-i18n="btn_reset_filters">
+              Réinitialiser
+            </button>
+          </div>
+        </div>
+
+        <!-- Division Filter Pills -->
+        <div class="flex flex-wrap gap-2" id="magasin-domain-pills">
+          <button type="button" data-domain="all" onclick="setMagasinDomain('all')" class="mag-pill px-3 py-1.5 rounded-lg text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer" data-i18n="pill_all">
+            Toutes les divisions
+          </button>
+          <button type="button" data-domain="d1" onclick="setMagasinDomain('d1')" class="mag-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-naieCyan-500 transition-colors cursor-pointer" data-i18n="pill_d1">
+            Compresseurs & Sécheurs
+          </button>
+          <button type="button" data-domain="d2" onclick="setMagasinDomain('d2')" class="mag-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-naieCyan-500 transition-colors cursor-pointer" data-i18n="pill_d2">
+            Moteurs & Groupes Électrogènes
+          </button>
+          <button type="button" data-domain="d3" onclick="setMagasinDomain('d3')" class="mag-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-naieCyan-500 transition-colors cursor-pointer" data-i18n="pill_d3">
+            Chariots & Magasinage
+          </button>
+          <button type="button" data-domain="d4" onclick="setMagasinDomain('d4')" class="mag-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-naieCyan-500 transition-colors cursor-pointer" data-i18n="pill_d4">
+            Traitement de l'Eau
+          </button>
+          <button type="button" data-domain="d5" onclick="setMagasinDomain('d5')" class="mag-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-naieCyan-500 transition-colors cursor-pointer" data-i18n="pill_d5">
+            Machines-Outils & Assemblage
+          </button>
+          <button type="button" data-domain="d6" onclick="setMagasinDomain('d6')" class="mag-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-naieCyan-500 transition-colors cursor-pointer" data-i18n="pill_d6">
+            Énergie & Environnement
+          </button>
+        </div>
+      </div>
+
+      <!-- Equipment Cards Grid -->
+      <div id="magasin-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated from live localStorage stock -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6 CORE INDUSTRIAL DIVISIONS ==================== -->
+  <section id="divisions" class="py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-naieCyan-600" data-i18n="ambition_eyebrow">Notre Ambition</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-naieNavy-900 mt-1" data-i18n="ambition_heading">
+          6 Divisions d'Expertise Industrielle
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2" data-i18n="ambition_intro">
+          Contribuer à la productivité de nos clients en fournissant une gamme complète de solutions et de services dans les domaines suivants :
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Division 1 -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:border-naieCyan-500 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center mb-4 border border-sky-100">
+              <i data-lucide="wind" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-naieNavy-900" data-i18n="d1_title">Compresseurs d'Air et Sécheurs d'Air</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mt-2" data-i18n="d1_desc">
+              Fourniture et maintenance de compresseurs d'air fixes et mobiles, ainsi que de sécheurs d'air pour garantir une gestion optimale de l'air comprimé.
+            </p>
+          </div>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="jumpToMagasinDomain('d1')" class="text-xs font-bold text-naieCyan-600 hover:text-naieNavy-900 inline-flex items-center gap-1 cursor-pointer">
+              <span data-i18n="btn_see_stock">Voir les équipements en stock</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Division 2 -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:border-naieCyan-500 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center mb-4 border border-sky-100">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-naieNavy-900" data-i18n="d2_title">Moteurs et Groupes Électrogènes</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mt-2" data-i18n="d2_desc">
+              Équipements de moteurs industriels et marins, groupes électrogènes diesel et à gaz, ainsi que modules de cogénération fonctionnant sur des moteurs à gaz pour des solutions énergétiques efficaces.
+            </p>
+          </div>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="jumpToMagasinDomain('d2')" class="text-xs font-bold text-naieCyan-600 hover:text-naieNavy-900 inline-flex items-center gap-1 cursor-pointer">
+              <span data-i18n="btn_see_stock">Voir les équipements en stock</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Division 3 -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:border-naieCyan-500 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center mb-4 border border-sky-100">
+              <i data-lucide="truck" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-naieNavy-900" data-i18n="d3_title">Chariots Élévateurs et Équipements de Magasinage</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mt-2" data-i18n="d3_desc">
+              Vente et maintenance de chariots élévateurs et d'équipements de stockage pour améliorer la gestion et la logistique dans les environnements de travail.
+            </p>
+          </div>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="jumpToMagasinDomain('d3')" class="text-xs font-bold text-naieCyan-600 hover:text-naieNavy-900 inline-flex items-center gap-1 cursor-pointer">
+              <span data-i18n="btn_see_stock">Voir les équipements en stock</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Division 4 -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:border-naieCyan-500 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center mb-4 border border-sky-100">
+              <i data-lucide="droplets" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-naieNavy-900" data-i18n="d4_title">Traitement de l'Eau</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mt-2" data-i18n="d4_desc">
+              Solutions pour la filtration, l'adoucissement et le dessalement par osmose inverse, assurant un approvisionnement en eau de qualité.
+            </p>
+          </div>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="jumpToMagasinDomain('d4')" class="text-xs font-bold text-naieCyan-600 hover:text-naieNavy-900 inline-flex items-center gap-1 cursor-pointer">
+              <span data-i18n="btn_see_stock">Voir les équipements en stock</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Division 5 -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:border-naieCyan-500 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center mb-4 border border-sky-100">
+              <i data-lucide="wrench" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-naieNavy-900" data-i18n="d5_title">Machines à Outils et Systèmes d'Assemblage</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mt-2" data-i18n="d5_desc">
+              Équipements industriels et systèmes d'assemblage pour optimiser les processus de fabrication et de montage.
+            </p>
+          </div>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="jumpToMagasinDomain('d5')" class="text-xs font-bold text-naieCyan-600 hover:text-naieNavy-900 inline-flex items-center gap-1 cursor-pointer">
+              <span data-i18n="btn_see_stock">Voir les équipements en stock</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Division 6 -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:border-naieCyan-500 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center mb-4 border border-sky-100">
+              <i data-lucide="leaf" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-naieNavy-900" data-i18n="d6_title">Maîtrise de l'Énergie et Protection de l'Environnement</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mt-2" data-i18n="d6_desc">
+              Équipements pour la gestion énergétique et la protection environnementale, contribuant à des opérations durables et efficaces.
+            </p>
+          </div>
+          <div class="pt-4 mt-5 border-t border-slate-100 flex items-center justify-between">
+            <button type="button" onclick="jumpToMagasinDomain('d6')" class="text-xs font-bold text-naieCyan-600 hover:text-naieNavy-900 inline-flex items-center gap-1 cursor-pointer">
+              <span data-i18n="btn_see_stock">Voir les équipements en stock</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NOS CLIENTS & RÉFÉRENCES (SECTOR-FILTERABLE) ==================== -->
+  <section id="references" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-naieCyan-600" data-i18n="ref_eyebrow">Présence Terrain & Partenariats B2B</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-naieNavy-900 mt-1" data-i18n="ref_heading">
+            Nos Clients & Références
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl" data-i18n="ref_subtitle">
+            Découvrez nos déploiements industriels et contrats de maintenance réalisés à travers les pôles industriels tunisiens.
+          </p>
+        </div>
+
+        <button type="button" onclick="openPortal('client')" class="self-start md:self-auto inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-naieCyan-50 hover:bg-naieCyan-600 text-naieCyan-600 hover:text-white border border-sky-200 text-xs font-bold transition-colors cursor-pointer">
+          <i data-lucide="user-check" class="w-4 h-4"></i>
+          <span data-i18n="ref_portal_btn">Accéder à l'Espace Client</span>
+        </button>
+      </div>
+
+      <!-- Sector Filter Pills -->
+      <div class="flex flex-wrap gap-2" id="ref-sector-pills">
+        <button type="button" data-sector="all" onclick="setRefSector('all')" class="ref-pill px-3.5 py-2 rounded-xl text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer" data-i18n="sec_all">
+          Tous les secteurs
+        </button>
+        <button type="button" data-sector="energie" onclick="setRefSector('energie')" class="ref-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer" data-i18n="sec_energie">
+          Industrie & Énergie
+        </button>
+        <button type="button" data-sector="logistique" onclick="setRefSector('logistique')" class="ref-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer" data-i18n="sec_logistique">
+          Logistique & Stockage
+        </button>
+        <button type="button" data-sector="eau" onclick="setRefSector('eau')" class="ref-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer" data-i18n="sec_eau">
+          Eau & Environnement
+        </button>
+        <button type="button" data-sector="fabrication" onclick="setRefSector('fabrication')" class="ref-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer" data-i18n="sec_fabrication">
+          Fabrication & Montage
+        </button>
+      </div>
+
+      <!-- Client References Grid -->
+      <div id="references-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section id="contact" class="py-16 lg:py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10">
+
+        <!-- Official Contact Information -->
+        <div class="lg:col-span-5 space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-naieCyan-600" data-i18n="contact_eyebrow">Coordonnées Officielles</span>
+            <h2 class="font-display text-3xl font-extrabold text-naieNavy-900 mt-1" data-i18n="contact_heading">
+              Contactez NAIE
+            </h2>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-2xs">
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs font-bold uppercase text-slate-500" data-i18n="label_address">Adresse</div>
+                <p class="text-sm font-semibold text-naieNavy-900 mt-0.5">
+                  GP1 KM13 Imm. Salle des Fêtes LYNDA, Ezzahra 2034, Tunisie
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center shrink-0">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+              </div>
+              <div class="text-sm font-medium text-naieNavy-900 space-y-0.5">
+                <div>GSM : <a href="tel:+21699330726" class="text-naieCyan-600 hover:underline font-semibold">+216 99 330 726</a></div>
+                <div>WhatsApp : <a href="https://wa.me/21699330726" target="_blank" rel="noopener noreferrer" class="text-emerald-600 hover:underline font-semibold">+216 99 330 726</a></div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-naieCyan-50 text-naieCyan-600 flex items-center justify-center shrink-0">
+                <i data-lucide="globe" class="w-5 h-5"></i>
+              </div>
+              <div class="text-sm font-medium text-naieNavy-900 space-y-0.5">
+                <div>Email : <a href="mailto:hdtc2010@gmail.com" class="text-naieCyan-600 hover:underline font-semibold">hdtc2010@gmail.com</a></div>
+                <div>Site : <a href="http://www.naie-tn.com/" target="_blank" rel="noopener noreferrer" class="text-naieCyan-600 hover:underline font-semibold">http://www.naie-tn.com/</a></div>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="https://wa.me/21699330726?text=Bonjour%20NAIE%20(Ezzahra)%2C%20je%20souhaite%20prendre%20contact%20avec%20vous." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-colors inline-flex items-center justify-center gap-2">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span data-i18n="contact_wa_btn">Discuter sur WhatsApp (+216 99 330 726)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Contact & RFQ Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-2xs">
+            <h3 class="font-display text-xl font-bold text-naieNavy-900 mb-1" data-i18n="form_title">
+              Demande de Devis & Étude Technique
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 mb-5" data-i18n="form_subtitle">
+              Notre équipe commerciale et technique à Ezzahra vous répond sous 24h ouvrées.
+            </p>
+
+            <form onsubmit="submitDirectContactRfq(event)" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="field_name">Nom & Prénom *</label>
+                  <input id="direct-name" type="text" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-naieCyan-500" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="field_company">Société *</label>
+                  <input id="direct-company" type="text" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-naieCyan-500" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="field_email">Email *</label>
+                  <input id="direct-email" type="email" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-naieCyan-500" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="field_phone">Téléphone *</label>
+                  <input id="direct-phone" type="tel" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-naieCyan-500" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="field_message">Besoins techniques (Équipement, puissance, quantité) *</label>
+                <textarea id="direct-message" rows="3" required class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-naieCyan-500"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-naieNavy-900 hover:bg-naieCyan-600 text-white text-sm font-bold transition-colors inline-flex items-center justify-center gap-2 cursor-pointer">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span data-i18n="btn_submit">Envoyer la demande</span>
+              </button>
+
+              <div id="direct-feedback" class="hidden p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold"></div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OFFICIAL FOOTER ==================== -->
+  <footer class="bg-naieNavy-950 text-slate-400 border-t border-naieNavy-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="space-y-3">
+          <div class="font-display font-extrabold text-white text-lg">NAIE — North Africa Industrial Equipment</div>
+          <p class="text-xs leading-relaxed text-slate-400" data-i18n="footer_summary">
+            Distribution, magasin d'équipements industriels et maintenance terrain en Tunisie. Solutions professionnelles et accompagnement technique sur mesure.
+          </p>
+        </div>
+
+        <div class="space-y-2 text-xs">
+          <div class="font-display font-bold text-white uppercase tracking-wider mb-2" data-i18n="footer_nav_title">Navigation & Portails</div>
+          <div><a href="#divisions" class="hover:text-naieCyan-400">6 Divisions Industrielles</a></div>
+          <div><a href="#magasin" class="hover:text-naieCyan-400">Magasin — Stock Réel</a></div>
+          <div><a href="#references" class="hover:text-naieCyan-400">Clients & Références</a></div>
+          <div><button type="button" onclick="openPortal('client')" class="hover:text-naieCyan-400 cursor-pointer">Espace Client (Devis & SAV)</button></div>
+          <div><button type="button" onclick="openPortal('manager')" class="hover:text-naieGold-400 cursor-pointer">Espace Directeur (Gestion Stock)</button></div>
+        </div>
+
+        <div class="space-y-1.5 text-xs">
+          <div class="font-display font-bold text-white uppercase tracking-wider mb-2">Siège & Magasin Ezzahra</div>
+          <div>GP1 KM13 Imm. Salle des Fêtes LYNDA, Ezzahra 2034, Tunisie</div>
+          <div>GSM : <a href="tel:+21699330726" class="text-naieCyan-400 hover:underline">+216 99 330 726</a></div>
+          <div>WhatsApp : <a href="https://wa.me/21699330726" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">+216 99 330 726</a></div>
+          <div>Email : <a href="mailto:hdtc2010@gmail.com" class="text-naieCyan-400 hover:underline">hdtc2010@gmail.com</a></div>
+        </div>
+      </div>
+
+      <div class="border-t border-naieNavy-800 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <span>© NAIE — North Africa Industrial Equipment. Tous droits réservés.</span>
+        <div class="flex items-center gap-4">
+          <a href="http://www.naie-tn.com/" target="_blank" rel="noopener noreferrer" class="hover:text-naieCyan-400">http://www.naie-tn.com/</a>
+          <a href="#directeur" onclick="event.preventDefault(); openPortal('manager')" class="text-slate-500 hover:text-naieGold-400 underline cursor-pointer">Accès Administration</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== TECHNICAL SPECIFICATION MODAL ==================== -->
+  <div id="specs-modal" class="hidden fixed inset-0 z-50 bg-naieNavy-950/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full border border-slate-200 shadow-2xl overflow-hidden animate-fadeSlide">
+      <div class="bg-naieNavy-900 text-white px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span id="modal-sku" class="text-xs font-bold uppercase tracking-wider text-naieCyan-400">SKU</span>
+          <span class="text-slate-500">•</span>
+          <span id="modal-series" class="text-xs font-semibold text-slate-300">Série</span>
+        </div>
+        <button type="button" onclick="closeSpecsModal()" class="text-slate-300 hover:text-white cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-4">
+        <div class="flex items-start justify-between gap-3">
+          <h3 id="modal-title" class="font-display text-xl font-extrabold text-naieNavy-900">Équipement</h3>
+          <span id="modal-stock-badge" class="shrink-0"></span>
+        </div>
+        <div id="modal-domain" class="text-xs font-semibold text-naieCyan-600">Division</div>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-1.5">
+          <div class="text-xs font-bold uppercase text-slate-500" data-i18n="modal_specs_label">Fiche Technique & Caractéristiques</div>
+          <p id="modal-specs" class="text-sm text-slate-700 leading-relaxed"></p>
+        </div>
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="closeSpecsModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50 cursor-pointer" data-i18n="btn_close">
+            Fermer
+          </button>
+          <button id="modal-add-rfq-btn" type="button" class="px-4 py-2.5 rounded-xl bg-naieCyan-600 hover:bg-naieCyan-500 text-white text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer">
+            <i data-lucide="plus" class="w-4 h-4"></i>
+            <span data-i18n="btn_add_rfq">Ajouter au Devis (RFQ)</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== INTERACTIVE RFQ DRAWER ==================== -->
+  <div id="rfq-drawer" class="hidden fixed inset-0 z-50 bg-naieNavy-950/75 backdrop-blur-xs flex justify-end">
+    <div class="bg-white w-full max-w-md h-full flex flex-col shadow-2xl border-l border-slate-200">
+      <div class="bg-naieNavy-900 text-white px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="clipboard-list" class="w-5 h-5 text-naieCyan-400"></i>
+          <h3 class="font-display font-bold text-base" data-i18n="rfq_drawer_title">Demande de Devis (RFQ)</h3>
+        </div>
+        <button type="button" onclick="toggleRfqDrawer(false)" class="text-slate-300 hover:text-white cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="rfq-items-container" class="flex-1 overflow-y-auto p-5 space-y-3">
+        <!-- Selected items list -->
+      </div>
+
+      <form onsubmit="submitRfqCart(event)" class="p-5 bg-slate-50 border-t border-slate-200 space-y-3">
+        <input id="rfq-client-company" type="text" required placeholder="Nom de la Société *" class="w-full px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+        <div class="grid grid-cols-2 gap-2">
+          <input id="rfq-client-contact" type="text" required placeholder="Contact (Nom & Prénom) *" class="px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+          <input id="rfq-client-phone" type="tel" required placeholder="Téléphone / Email *" class="px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl" />
+        </div>
+        <textarea id="rfq-client-notes" rows="2" placeholder="Précisions techniques ou délai souhaité (optionnel)" class="w-full px-3 py-2 text-xs bg-white border border-slate-300 rounded-xl"></textarea>
+        <button type="submit" class="w-full py-3 px-4 rounded-xl bg-naieCyan-600 hover:bg-naieCyan-500 text-white text-xs font-bold transition-colors inline-flex items-center justify-center gap-2 cursor-pointer">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span data-i18n="rfq_submit_btn">Soumettre la demande de devis</span>
+        </button>
+        <a id="rfq-wa-direct-btn" href="https://wa.me/21699330726" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-colors inline-flex items-center justify-center gap-2">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span data-i18n="rfq_wa_btn">Envoyer le devis sur WhatsApp</span>
+        </a>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast-box" class="hidden fixed bottom-5 right-5 z-50 bg-naieNavy-900 text-white px-4 py-3 rounded-xl shadow-xl border border-naieCyan-500/40 text-xs font-semibold flex items-center gap-2.5 animate-fadeSlide">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+    <span id="toast-msg"></span>
+  </div>
+
+  <!-- ==================== APPLICATION STATE, PERSISTENCE & LOGIC ==================== -->
+  <script>
+    const STORAGE_KEYS = {
+      STOCK: 'naie_official_stock_v1',
+      RFQS: 'naie_official_rfqs_v1',
+      SAVS: 'naie_official_savs_v1',
+      CLIENT: 'naie_official_client_v1',
+      MGR_UNLOCKED: 'naie_official_mgr_unlocked_v1'
+    };
+
+    const INITIAL_STOCK = [
+      {
+        id: 'eq-01',
+        sku: 'NAIE-CP-22V',
+        series: 'Série AirForce VSD',
+        domain: 'd1',
+        nameFr: 'Compresseur à Vis Lubrifié 22 kW — 10 Bar',
+        nameEn: 'Lubricated Screw Compressor 22 kW — 10 Bar',
+        specsFr: 'Débit 3.4 m³/min à 10 bar, variateur de fréquence intégré (VSD), moteur IE4 haut rendement, niveau sonore 66 dB(A).',
+        specsEn: 'Flow 3.4 m³/min at 10 bar, integrated VSD inverter, IE4 high-efficiency motor, 66 dB(A) low noise.',
+        qty: 3,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-02',
+        sku: 'NAIE-SD-400',
+        series: 'Série DryTech Pro',
+        domain: 'd1',
+        nameFr: 'Sécheur d’Air Frigorifique Haute Capacité 4.2 m³/min',
+        nameEn: 'High-Capacity Refrigerated Air Dryer 4.2 m³/min',
+        specsFr: 'Point de rosée sous pression +3°C, fluide écologique R513A, purgeur électronique sans perte d’air et pré-filtration.',
+        specsEn: '+3°C pressure dew point, eco-friendly R513A refrigerant, zero-loss electronic drain and pre-filtration.',
+        qty: 5,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-03',
+        sku: 'NAIE-GE-150D',
+        series: 'Série PowerGen Prime',
+        domain: 'd2',
+        nameFr: 'Groupe Électrogène Diesel Insonorisé 150 kVA',
+        nameEn: 'Soundproof Diesel Generator Set 150 kVA',
+        specsFr: 'Moteur industriel 400V/230V 50Hz, armoire inverseur automatique ATS incluse, réservoir autonome 12h, capotage anti-corrosion.',
+        specsEn: 'Industrial 400V/230V 50Hz engine, automatic transfer switch (ATS) included, 12h autonomy tank, anti-corrosion canopy.',
+        qty: 2,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-04',
+        sku: 'NAIE-CG-250G',
+        series: 'Série CoGen Gas',
+        domain: 'd2',
+        nameFr: 'Module de Cogénération & Groupe à Gaz 250 kWe',
+        nameEn: 'Gas Cogeneration & Generator Module 250 kWe',
+        specsFr: 'Production combinée électricité + eau chaude industrielle 90°C, rendement global > 86%, contrôleur parallèle réseau.',
+        specsEn: 'Combined electricity + 90°C industrial hot water production, overall efficiency > 86%, grid-parallel controller.',
+        qty: 0,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-05',
+        sku: 'NAIE-CH-25E',
+        series: 'Série LiftMaster Li-Ion',
+        domain: 'd3',
+        nameFr: 'Chariot Élévateur Électrique 2.5 Tonnes Triplex',
+        nameEn: '2.5 Ton Triplex Electric Forklift',
+        specsFr: 'Hauteur de levée 4.80 m, déplacement latéral intégré, batterie haute autonomie, feux de sécurité BlueSpot.',
+        specsEn: '4.80 m lift height, integrated side-shifter, high-autonomy battery pack, BlueSpot safety warning lights.',
+        qty: 2,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-06',
+        sku: 'NAIE-TR-18L',
+        series: 'Série LogiMove Compact',
+        domain: 'd3',
+        nameFr: 'Transpalette Électrique Accompagnant 1.8 T',
+        nameEn: '1.8 T Pedestrian Electric Pallet Truck',
+        specsFr: 'Châssis compact pour allées étroites, batterie Lithium-Ion charge rapide 2h, fourches 1150 × 540 mm.',
+        specsEn: 'Compact chassis for narrow aisles, 2h fast-charge Lithium-Ion battery, 1150 × 540 mm forks.',
+        qty: 6,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-07',
+        sku: 'NAIE-OI-5000',
+        series: 'Série AquaPure RO',
+        domain: 'd4',
+        nameFr: 'Unité d’Osmose Inverse Industrielle 5 m³/h',
+        nameEn: 'Industrial Reverse Osmosis Unit 5 m³/h',
+        specsFr: 'Membranes haute réjection 99.5%, préfiltration sable et charbon actif, automate PLC de mesure conductivité et débit.',
+        specsEn: '99.5% high-rejection membranes, sand & activated carbon pre-filtration, PLC conductivity and flow monitoring.',
+        qty: 1,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-08',
+        sku: 'NAIE-AD-300',
+        series: 'Série SoftWater Duplex',
+        domain: 'd4',
+        nameFr: 'Adoucisseur d’Eau Industriel Duplex Automatique',
+        nameEn: 'Automatic Duplex Industrial Water Softener',
+        specsFr: 'Fonctionnement continu 24/7 par alternance de colonnes, vanne volumétrique intelligente, résine qualité alimentaire.',
+        specsEn: '24/7 continuous alternating column operation, smart volumetric control valve, food-grade ion-exchange resin.',
+        qty: 4,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-09',
+        sku: 'NAIE-AS-900',
+        series: 'Série TorqueLine Pro',
+        domain: 'd5',
+        nameFr: 'Système de Vissage & Assemblage Pneumatique Précision',
+        nameEn: 'Precision Pneumatic Fastening & Assembly System',
+        specsFr: 'Contrôle de couple haute répétabilité, bras pantographe articulé anti-réaction pour postes de montage industriel.',
+        specsEn: 'High-repeatability torque control, articulated reaction-absorbing pantograph arm for industrial assembly stations.',
+        qty: 4,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-10',
+        sku: 'NAIE-MO-600',
+        series: 'Série MetalCut CNC',
+        domain: 'd5',
+        nameFr: 'Scie à Ruban Industrielle Semi-Automatique 320 mm',
+        nameEn: '320 mm Semi-Automatic Industrial Band Saw',
+        specsFr: 'Coupe d’aciers pleins et profilés jusqu’à Ø 320 mm, étau hydraulique, variateur vitesse de lame et arrosage intégré.',
+        specsEn: 'Cuts solid steel and profiles up to Ø 320 mm, hydraulic vise, variable blade speed inverter and integrated coolant.',
+        qty: 1,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-11',
+        sku: 'NAIE-EN-300',
+        series: 'Série EcoGrid PFC',
+        domain: 'd6',
+        nameFr: 'Armoire de Compensation d’Énergie Réactive 300 kVAr',
+        nameEn: '300 kVAr Reactive Energy Compensation Cabinet',
+        specsFr: 'Régulation automatique du cos φ > 0.96, condensateurs renforcés anti-harmoniques, élimination des pénalités STEG.',
+        specsEn: 'Automatic cos φ > 0.96 regulation, detuned anti-harmonic capacitors, eliminates utility reactive power penalties.',
+        qty: 2,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-12',
+        sku: 'NAIE-FL-800',
+        series: 'Série CleanAir Extract',
+        domain: 'd6',
+        nameFr: 'Dépoussiéreur Industriel à Cartouches 8 000 m³/h',
+        nameEn: '8,000 m³/h Cartridge Industrial Dust Collector',
+        specsFr: 'Filtration haute efficacité des fumées de soudage et poussières fines, décolmatage pneumatique automatique.',
+        specsEn: 'High-efficiency welding fume and fine dust filtration, automatic pneumatic pulse-jet filter cleaning.',
+        qty: 0,
+        visibility: 'PUBLIC'
+      },
+      {
+        id: 'eq-13',
+        sku: 'NAIE-PRV-01',
+        series: 'Réserve Direction',
+        domain: 'd1',
+        nameFr: 'Lot Pièces & Équipements Réservés (Usage Interne)',
+        nameEn: 'Reserved Spare Parts & Units (Internal Stock)',
+        specsFr: 'Stock interne réservé aux contrats de maintenance.',
+        specsEn: 'Internal stock reserved for maintenance contracts.',
+        qty: 8,
+        visibility: 'PRIVATE'
+      }
+    ];
+
+    const CLIENT_REFERENCES = [
+      {
+        id: 'ref-1',
+        sector: 'energie',
+        sectorFr: 'Industrie & Énergie',
+        sectorEn: 'Industry & Energy',
+        location: 'Zone Industrielle Ben Arous & Bir El Kassaa',
+        titleFr: 'Centrale d’Air Comprimé & Secours Électrique',
+        titleEn: 'Compressed Air Station & Backup Power',
+        equipmentFr: '2x Compresseurs à vis VSD 22 kW, sécheurs frigorifiques et groupe électrogène 150 kVA avec contrat de maintenance préventive.',
+        equipmentEn: '2x 22 kW VSD screw compressors, refrigerated dryers and 150 kVA generator set under preventive maintenance contract.'
+      },
+      {
+        id: 'ref-2',
+        sector: 'logistique',
+        sectorFr: 'Logistique & Stockage',
+        sectorEn: 'Logistics & Warehousing',
+        location: 'Radès & Pôle Logistique Grand Tunis',
+        titleFr: 'Flotte de Manutention & Magasinage Haute Densité',
+        titleEn: 'High-Density Material Handling & Warehousing Fleet',
+        equipmentFr: 'Chariots élévateurs électriques 2.5T triplex et transpalettes Lithium-Ion avec assistance technique sur site.',
+        equipmentEn: '2.5T triplex electric forklifts and Lithium-Ion pallet trucks with dedicated on-site technical support.'
+      },
+      {
+        id: 'ref-3',
+        sector: 'eau',
+        sectorFr: 'Eau & Environnement',
+        sectorEn: 'Water & Environment',
+        location: 'Zone Industrielle Zaghouan & Enfida',
+        titleFr: 'Station d’Osmose Inverse & Adoucissement Process',
+        titleEn: 'Reverse Osmosis & Process Water Softening Plant',
+        equipmentFr: 'Unité d’osmose inverse 5 m³/h et adoucisseurs duplex automatiques pour ligne de production agroalimentaire.',
+        equipmentEn: '5 m³/h reverse osmosis unit and automatic duplex water softeners for food-processing production line.'
+      },
+      {
+        id: 'ref-4',
+        sector: 'fabrication',
+        sectorFr: 'Fabrication & Montage',
+        sectorEn: 'Manufacturing & Assembly',
+        location: 'Sousse & Sahel Industriel',
+        titleFr: 'Équipement d’Ateliers Mécaniques & Lignes d’Assemblage',
+        titleEn: 'Mechanical Workshops & Assembly Line Equipment',
+        equipmentFr: 'Systèmes de vissage pneumatique à contrôle de couple et scies à ruban industrielles semi-automatiques.',
+        equipmentEn: 'Torque-controlled pneumatic fastening systems and semi-automatic industrial band saws.'
+      },
+      {
+        id: 'ref-5',
+        sector: 'energie',
+        sectorFr: 'Industrie & Énergie',
+        sectorEn: 'Industry & Energy',
+        location: 'Sfax — Zone Industrielle Poudrière',
+        titleFr: 'Optimisation Énergétique & Compensation Cos φ',
+        titleEn: 'Energy Optimization & Power Factor Compensation',
+        equipmentFr: 'Installation d’armoires de compensation d’énergie réactive 300 kVAr et audit de performance énergétique.',
+        equipmentEn: 'Installation of 300 kVAr reactive energy compensation cabinets and industrial energy efficiency audit.'
+      },
+      {
+        id: 'ref-6',
+        sector: 'eau',
+        sectorFr: 'Eau & Environnement',
+        sectorEn: 'Water & Environment',
+        location: 'Mghira & Ezzahra',
+        titleFr: 'Traitement d’Air & Dépoussiérage d’Atelier',
+        titleEn: 'Workshop Air Filtration & Dust Extraction',
+        equipmentFr: 'Dépoussiéreurs industriels à cartouches filtrantes et réseaux de distribution d’air comprimé en aluminium.',
+        equipmentEn: 'Cartridge industrial dust collectors and modular aluminum compressed air distribution piping.'
+      }
+    ];
+
+    const INITIAL_RFQS = [
+      {
+        id: 'RFQ-2026-104',
+        date: '10/12/2026',
+        company: 'Société Industrielle du Cap Bon',
+        contact: 'M. Karim Mansour',
+        items: '1x NAIE-CP-22V, 1x NAIE-SD-400',
+        status: 'En cours d’étude'
+      }
+    ];
+
+    const INITIAL_SAVS = [
+      {
+        id: 'SAV-2026-308',
+        date: '09/12/2026',
+        company: 'Unité Agro-Conditionnement Ben Arous',
+        domain: "Compresseurs d'Air et Sécheurs d'Air",
+        urgency: 'Maintenance Préventive',
+        notes: 'Révision périodique 4000h compresseur à vis et contrôle point de rosée sécheur.',
+        status: 'Intervention planifiée'
+      }
+    ];
+
+    const DOMAIN_LABELS = {
+      fr: {
+        d1: "Compresseurs d'Air et Sécheurs d'Air",
+        d2: "Moteurs et Groupes Électrogènes",
+        d3: "Chariots Élévateurs et Équipements de Magasinage",
+        d4: "Traitement de l'Eau",
+        d5: "Machines à Outils et Systèmes d'Assemblage",
+        d6: "Maîtrise de l'Énergie et Protection de l'Environnement"
+      },
+      en: {
+        d1: "Air Compressors and Air Dryers",
+        d2: "Engines and Generator Sets",
+        d3: "Forklifts and Warehouse Equipment",
+        d4: "Water Treatment",
+        d5: "Machine Tools and Assembly Systems",
+        d6: "Energy Management and Environmental Protection"
+      }
+    };
+
+    const TRANSLATIONS = {
+      fr: {
+        nav_home: "Accueil",
+        nav_divisions: "Divisions",
+        nav_magasin: "Magasin (Stock Réel)",
+        nav_clients: "Clients & Références",
+        nav_contact: "Contact",
+        nav_client_space: "Espace Client",
+        nav_manager_space: "Espace Directeur",
+        nav_rfq: "Devis",
+        mgr_tab_title: "Espace Directeur (Stock)",
+        btn_close: "Fermer",
+        hero_badge: "Solutions Industrielles, Équipements & Maintenance",
+        hero_desc: "North Africa Industrial Equipment (NAIE) est spécialisé dans la distribution et la maintenance d'équipements industriels, offrant des solutions adaptées aux besoins des professionnels. Notre force réside dans notre présence sur le terrain et notre implication directe auprès de nos clients.",
+        hero_cta_magasin: "Explorer le Magasin (Stock Réel)",
+        hero_cta_wa: "WhatsApp Direct (+216 99 330 726)",
+        hero_panel_title: "Nos 6 Divisions Industrielles",
+        hero_panel_hint: "Filtrer le Magasin",
+        d1_title: "Compresseurs d'Air et Sécheurs d'Air",
+        d1_desc: "Fourniture et maintenance de compresseurs d'air fixes et mobiles, ainsi que de sécheurs d'air pour garantir une gestion optimale de l'air comprimé.",
+        d2_title: "Moteurs et Groupes Électrogènes",
+        d2_desc: "Équipements de moteurs industriels et marins, groupes électrogènes diesel et à gaz, ainsi que modules de cogénération fonctionnant sur des moteurs à gaz pour des solutions énergétiques efficaces.",
+        d3_title: "Chariots Élévateurs et Équipements de Magasinage",
+        d3_desc: "Vente et maintenance de chariots élévateurs et d'équipements de stockage pour améliorer la gestion et la logistique dans les environnements de travail.",
+        d4_title: "Traitement de l'Eau",
+        d4_desc: "Solutions pour la filtration, l'adoucissement et le dessalement par osmose inverse, assurant un approvisionnement en eau de qualité.",
+        d5_title: "Machines à Outils et Systèmes d'Assemblage",
+        d5_desc: "Équipements industriels et systèmes d'assemblage pour optimiser les processus de fabrication et de montage.",
+        d6_title: "Maîtrise de l'Énergie et Protection de l'Environnement",
+        d6_desc: "Équipements pour la gestion énergétique et la protection environnementale, contribuant à des opérations durables et efficaces.",
+        mag_eyebrow: "Catalogue Officiel & Disponibilité",
+        mag_heading: "Magasin — Catalogue des Équipements & Stock Réel",
+        mag_subtitle: "Consultez la disponibilité en temps réel de nos équipements à notre dépôt d'Ezzahra et constituez votre demande de devis (RFQ).",
+        mag_mgr_shortcut: "Mise à jour Stock (Direction)",
+        filter_stock_all: "Tous (Stock & Commande)",
+        filter_stock_in: "En Stock",
+        filter_stock_order: "Sur Commande",
+        btn_reset_filters: "Réinitialiser",
+        pill_all: "Toutes les divisions",
+        pill_d1: "Compresseurs & Sécheurs",
+        pill_d2: "Moteurs & Groupes Électrogènes",
+        pill_d3: "Chariots & Magasinage",
+        pill_d4: "Traitement de l'Eau",
+        pill_d5: "Machines-Outils & Assemblage",
+        pill_d6: "Énergie & Environnement",
+        ambition_eyebrow: "Notre Ambition",
+        ambition_heading: "6 Divisions d'Expertise Industrielle",
+        ambition_intro: "Contribuer à la productivité de nos clients en fournissant une gamme complète de solutions et de services dans les domaines suivants :",
+        btn_see_stock: "Voir les équipements en stock",
+        ref_eyebrow: "Présence Terrain & Partenariats B2B",
+        ref_heading: "Nos Clients & Références",
+        ref_subtitle: "Découvrez nos déploiements industriels et contrats de maintenance réalisés à travers les pôles industriels tunisiens.",
+        ref_portal_btn: "Accéder à l'Espace Client",
+        sec_all: "Tous les secteurs",
+        sec_energie: "Industrie & Énergie",
+        sec_logistique: "Logistique & Stockage",
+        sec_eau: "Eau & Environnement",
+        sec_fabrication: "Fabrication & Montage",
+        contact_eyebrow: "Coordonnées Officielles",
+        contact_heading: "Contactez NAIE",
+        label_address: "Adresse",
+        form_title: "Demande de Devis & Étude Technique",
+        form_subtitle: "Notre équipe commerciale et technique à Ezzahra vous répond sous 24h ouvrées.",
+        field_name: "Nom & Prénom *",
+        field_company: "Société *",
+        field_email: "Email *",
+        field_phone: "Téléphone *",
+        field_message: "Besoins techniques (Équipement, puissance, quantité) *",
+        btn_submit: "Envoyer la demande",
+        footer_summary: "Distribution, magasin d'équipements industriels et maintenance terrain en Tunisie. Solutions professionnelles et accompagnement technique sur mesure.",
+        footer_nav_title: "Navigation & Portails",
+        modal_specs_label: "Fiche Technique & Caractéristiques",
+        btn_add_rfq: "Ajouter au Devis (RFQ)",
+        rfq_drawer_title: "Demande de Devis (RFQ)",
+        rfq_submit_btn: "Soumettre la demande de devis",
+        rfq_wa_btn: "Envoyer le devis sur WhatsApp",
+        contact_wa_btn: "Discuter sur WhatsApp (+216 99 330 726)",
+        sav_wa_btn: "Contacter SAV sur WhatsApp",
+        client_portal_eyebrow: "Portail B2B Client NAIE",
+        client_profile_saved: "Profil enregistré automatiquement",
+        profile_company: "Société",
+        profile_contact: "Contact Principal",
+        profile_sector: "Secteur d'activité",
+        btn_save_profile: "Mettre à jour le profil",
+        client_tab_rfq: "Suivi des Demandes de Devis (RFQ)",
+        client_tab_sav: "Assistance & Maintenance (SAV)",
+        client_rfq_desc: "Historique complet de vos demandes de devis soumises depuis le Magasin NAIE.",
+        btn_new_rfq_from_store: "Nouveau Devis depuis le Magasin",
+        sav_form_title: "Demande d'Intervention / SAV",
+        sav_form_sub: "Équipe technique NAIE mobile sur toute la Tunisie",
+        sav_domain_label: "Division / Équipement concerné",
+        sav_urgency_label: "Niveau d'urgence",
+        sav_notes_label: "Description technique & localisation du site",
+        sav_submit_btn: "Enregistrer le ticket SAV",
+        mgr_lock_title: "Accès Directeur — Gestion du Stock",
+        mgr_lock_desc: "Veuillez saisir votre code PIN confidentiel pour piloter le stock réel du magasin et superviser les demandes clients.",
+        mgr_pin_label: "Code PIN Directeur",
+        mgr_unlock_btn: "Connexion",
+        mgr_dash_title: "Tableau de Bord Stock & Opérations NAIE",
+        btn_logout: "Verrouiller / Déconnexion",
+        kpi_refs: "Total Références",
+        kpi_units: "Unités en Stock Réel",
+        kpi_low: "Articles en Rupture / Sur Commande",
+        kpi_inquiries: "Demandes RFQ & SAV actives",
+        mgr_tab_inventory: "Gestion du Stock & Catalogue Magasin",
+        mgr_tab_requests: "Demandes Clients (RFQ & SAV)",
+        mgr_add_title: "Ajouter un Équipement au Stock",
+        mgr_add_btn: "Publier dans le Stock & Magasin",
+        mgr_table_title: "Inventaire Réel du Magasin (Mise à jour instantanée)",
+        th_product: "Équipement & Série",
+        th_domain: "Division",
+        th_status: "Statut Magasin",
+        th_qty: "Quantité en Stock"
+      },
+      en: {
+        nav_home: "Home",
+        nav_divisions: "Divisions",
+        nav_magasin: "Store (Live Stock)",
+        nav_clients: "Clients & References",
+        nav_contact: "Contact",
+        nav_client_space: "Client Space",
+        nav_manager_space: "Director Space",
+        nav_rfq: "Quote",
+        mgr_tab_title: "Director Space (Stock)",
+        btn_close: "Close",
+        hero_badge: "Industrial Solutions, Equipment & Maintenance",
+        hero_desc: "North Africa Industrial Equipment (NAIE) specializes in the distribution and maintenance of industrial equipment, providing solutions tailored to professionals. Our strength lies in our field presence and direct involvement with our customers.",
+        hero_cta_magasin: "Explore Store (Live Stock)",
+        hero_cta_wa: "Direct WhatsApp (+216 99 330 726)",
+        hero_panel_title: "Our 6 Industrial Divisions",
+        hero_panel_hint: "Filter Store",
+        d1_title: "Air Compressors and Air Dryers",
+        d1_desc: "Supply and maintenance of stationary and portable air compressors, as well as air dryers to ensure optimal compressed air management.",
+        d2_title: "Engines and Generator Sets",
+        d2_desc: "Industrial and marine engine equipment, diesel and gas generator sets, as well as cogeneration modules running on gas engines for efficient energy solutions.",
+        d3_title: "Forklifts and Warehouse Equipment",
+        d3_desc: "Sales and maintenance of forklifts and storage equipment to improve management and logistics in work environments.",
+        d4_title: "Water Treatment",
+        d4_desc: "Solutions for filtration, softening, and reverse osmosis desalination, ensuring a quality water supply.",
+        d5_title: "Machine Tools and Assembly Systems",
+        d5_desc: "Industrial equipment and assembly systems to optimize manufacturing and assembly processes.",
+        d6_title: "Energy Management and Environmental Protection",
+        d6_desc: "Equipment for energy management and environmental protection, contributing to sustainable and efficient operations.",
+        mag_eyebrow: "Official Catalog & Availability",
+        mag_heading: "Store — Equipment Catalog & Live Stock",
+        mag_subtitle: "Check real-time availability of our industrial equipment at our Ezzahra warehouse and build your Request for Quote (RFQ).",
+        mag_mgr_shortcut: "Update Stock (Management)",
+        filter_stock_all: "All (In Stock & On Order)",
+        filter_stock_in: "In Stock",
+        filter_stock_order: "On Order",
+        btn_reset_filters: "Reset",
+        pill_all: "All divisions",
+        pill_d1: "Compressors & Dryers",
+        pill_d2: "Engines & Generators",
+        pill_d3: "Forklifts & Warehousing",
+        pill_d4: "Water Treatment",
+        pill_d5: "Machine Tools & Assembly",
+        pill_d6: "Energy & Environment",
+        ambition_eyebrow: "Our Ambition",
+        ambition_heading: "6 Industrial Expertise Divisions",
+        ambition_intro: "Contributing to our customers' productivity by providing a complete range of solutions and services in the following areas:",
+        btn_see_stock: "View equipment in stock",
+        ref_eyebrow: "Field Presence & B2B Partnerships",
+        ref_heading: "Our Clients & References",
+        ref_subtitle: "Discover our industrial deployments and maintenance contracts across Tunisia's major industrial hubs.",
+        ref_portal_btn: "Open Client Space",
+        sec_all: "All sectors",
+        sec_energie: "Industry & Energy",
+        sec_logistique: "Logistics & Warehousing",
+        sec_eau: "Water & Environment",
+        sec_fabrication: "Manufacturing & Assembly",
+        contact_eyebrow: "Official Contact Details",
+        contact_heading: "Contact NAIE",
+        label_address: "Address",
+        form_title: "Quote & Technical Study Request",
+        form_subtitle: "Our sales and engineering team in Ezzahra responds within 24 business hours.",
+        field_name: "Full Name *",
+        field_company: "Company *",
+        field_email: "Email *",
+        field_phone: "Phone *",
+        field_message: "Technical requirements (Equipment, power, quantity) *",
+        btn_submit: "Send Request",
+        footer_summary: "Industrial equipment distribution, live inventory store, and on-site maintenance across Tunisia. Tailored engineering support.",
+        footer_nav_title: "Navigation & Portals",
+        modal_specs_label: "Technical Datasheet & Specifications",
+        btn_add_rfq: "Add to Quote (RFQ)",
+        rfq_drawer_title: "Request for Quote (RFQ)",
+        rfq_submit_btn: "Submit Quote Request",
+        rfq_wa_btn: "Send Quote via WhatsApp",
+        contact_wa_btn: "Chat on WhatsApp (+216 99 330 726)",
+        sav_wa_btn: "Contact Support on WhatsApp",
+        client_portal_eyebrow: "NAIE B2B Client Portal",
+        client_profile_saved: "Profile saved automatically",
+        profile_company: "Company",
+        profile_contact: "Primary Contact",
+        profile_sector: "Industry Sector",
+        btn_save_profile: "Update Profile",
+        client_tab_rfq: "Quote Requests Tracking (RFQ)",
+        client_tab_sav: "Service & Maintenance (SAV)",
+        client_rfq_desc: "Complete history of quote requests submitted from the NAIE Store.",
+        btn_new_rfq_from_store: "New Quote from Store",
+        sav_form_title: "Maintenance / Service Request",
+        sav_form_sub: "Mobile NAIE field engineering team across Tunisia",
+        sav_domain_label: "Division / Equipment",
+        sav_urgency_label: "Urgency Level",
+        sav_notes_label: "Technical description & site location",
+        sav_submit_btn: "Submit Service Ticket",
+        mgr_lock_title: "Director Access — Stock Management",
+        mgr_lock_desc: "Enter your confidential PIN code to manage real warehouse inventory and oversee client requests.",
+        mgr_pin_label: "Director PIN Code",
+        mgr_unlock_btn: "Sign In",
+        mgr_dash_title: "NAIE Stock & Operations Dashboard",
+        btn_logout: "Lock / Sign Out",
+        kpi_refs: "Total SKUs",
+        kpi_units: "Units in Real Stock",
+        kpi_low: "Out of Stock / On Order",
+        kpi_inquiries: "Active RFQ & Service Tickets",
+        mgr_tab_inventory: "Stock & Store Catalog Management",
+        mgr_tab_requests: "Client Requests (RFQ & Service)",
+        mgr_add_title: "Add Equipment to Stock",
+        mgr_add_btn: "Publish to Stock & Store",
+        mgr_table_title: "Real Warehouse Inventory (Instant Store Sync)",
+        th_product: "Equipment & Series",
+        th_domain: "Division",
+        th_status: "Store Status",
+        th_qty: "Stock Quantity"
+      }
+    };
+
+    let activeLang = 'fr';
+    let selectedMagasinDomain = 'all';
+    let selectedRefSector = 'all';
+    let rfqCart = [];
+
+    // ==================== PERSISTENCE HELPERS (localStorage) ====================
+    function loadData(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(fallback));
+    }
+
+    function saveData(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {}
+    }
+
+    function getStock() {
+      return loadData(STORAGE_KEYS.STOCK, INITIAL_STOCK);
+    }
+
+    function saveStock(list) {
+      saveData(STORAGE_KEYS.STOCK, list);
+    }
+
+    function getRfqs() {
+      return loadData(STORAGE_KEYS.RFQS, INITIAL_RFQS);
+    }
+
+    function saveRfqs(list) {
+      saveData(STORAGE_KEYS.RFQS, list);
+    }
+
+    function getSavs() {
+      return loadData(STORAGE_KEYS.SAVS, INITIAL_SAVS);
+    }
+
+    function saveSavs(list) {
+      saveData(STORAGE_KEYS.SAVS, list);
+    }
+
+    function getClientProfile() {
+      return loadData(STORAGE_KEYS.CLIENT, {
+        company: 'Partenaire Industriel Tunisie',
+        contact: 'Direction Technique',
+        sector: 'Industrie & Énergie'
+      });
+    }
+
+    function isManagerAuthenticated() {
+      try {
+        return localStorage.getItem(STORAGE_KEYS.MGR_UNLOCKED) === 'true';
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function setManagerAuthenticated(state) {
+      try {
+        localStorage.setItem(STORAGE_KEYS.MGR_UNLOCKED, state ? 'true' : 'false');
+      } catch (e) {}
+      updateHeaderManagerIndicator();
+    }
+
+    function updateHeaderManagerIndicator() {
+      const unlocked = isManagerAuthenticated();
+      const badge = document.getElementById('header-mgr-live-badge');
+      const icon = document.getElementById('header-mgr-icon');
+      if (badge) {
+        badge.classList.toggle('hidden', !unlocked);
+      }
+      if (icon) {
+        icon.setAttribute('data-lucide', unlocked ? 'unlock' : 'lock');
+        lucide.createIcons();
+      }
+    }
+
+    function formatTodayDate() {
+      const now = new Date();
+      return now.toLocaleDateString('fr-FR');
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      const text = document.getElementById('toast-msg');
+      text.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 3400);
+    }
+
+    // ==================== LANGUAGE SWITCHER (FR / EN) ====================
+    function switchLang(lang) {
+      activeLang = lang;
+      document.documentElement.lang = lang;
+
+      const btnFr = document.getElementById('btn-fr');
+      const btnEn = document.getElementById('btn-en');
+      if (lang === 'fr') {
+        btnFr.className = 'px-2.5 py-0.5 rounded-md text-xs font-bold bg-naieCyan-500 text-white transition-colors cursor-pointer';
+        btnEn.className = 'px-2.5 py-0.5 rounded-md text-xs font-bold text-slate-300 hover:text-white transition-colors cursor-pointer';
+      } else {
+        btnEn.className = 'px-2.5 py-0.5 rounded-md text-xs font-bold bg-naieCyan-500 text-white transition-colors cursor-pointer';
+        btnFr.className = 'px-2.5 py-0.5 rounded-md text-xs font-bold text-slate-300 hover:text-white transition-colors cursor-pointer';
+      }
+
+      const dict = TRANSLATIONS[lang] || TRANSLATIONS.fr;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      renderMagasin();
+      renderReferences();
+      renderClientPortal();
+      renderManagerDashboard();
+      renderRfqCart();
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    // ==================== MAGASIN CATALOG & LIVE STOCK ====================
+    function jumpToMagasinDomain(domainKey) {
+      closePortal();
+      setMagasinDomain(domainKey);
+      const el = document.getElementById('magasin');
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function setMagasinDomain(domainKey) {
+      selectedMagasinDomain = domainKey;
+      document.querySelectorAll('.mag-pill').forEach((btn) => {
+        if (btn.getAttribute('data-domain') === domainKey) {
+          btn.className = 'mag-pill px-3 py-1.5 rounded-lg text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer';
+        } else {
+          btn.className = 'mag-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-naieCyan-500 transition-colors cursor-pointer';
+        }
+      });
+      renderMagasin();
+    }
+
+    function resetMagasinFilters() {
+      document.getElementById('magasin-search').value = '';
+      document.getElementById('magasin-stock-filter').value = 'all';
+      setMagasinDomain('all');
+    }
+
+    function renderMagasin() {
+      const stock = getStock();
+      const query = (document.getElementById('magasin-search')?.value || '').toLowerCase().trim();
+      const stockFilter = document.getElementById('magasin-stock-filter')?.value || 'all';
+
+      const filtered = stock.filter((item) => {
+        if (item.visibility === 'PRIVATE') return false;
+        if (selectedMagasinDomain !== 'all' && item.domain !== selectedMagasinDomain) return false;
+        if (stockFilter === 'in_stock' && item.qty <= 0) return false;
+        if (stockFilter === 'on_order' && item.qty > 0) return false;
+
+        if (query) {
+          const hay = `${item.sku} ${item.series || ''} ${item.nameFr} ${item.nameEn} ${item.specsFr} ${item.specsEn}`.toLowerCase();
+          if (!hay.includes(query)) return false;
+        }
+        return true;
+      });
+
+      const countEl = document.getElementById('magasin-count');
+      if (countEl) {
+        countEl.textContent = activeLang === 'fr'
+          ? `${filtered.length} équipement(s)`
+          : `${filtered.length} equipment item(s)`;
+      }
+
+      const grid = document.getElementById('magasin-grid');
+      if (!grid) return;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-slate-50 border border-slate-200 rounded-2xl p-8 text-center text-sm text-slate-600">
+            ${activeLang === 'fr' ? 'Aucun équipement ne correspond aux critères sélectionnés.' : 'No equipment matches the selected filters.'}
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((item) => {
+        const name = activeLang === 'fr' ? item.nameFr : item.nameEn;
+        const specs = activeLang === 'fr' ? item.specsFr : item.specsEn;
+        const domainName = DOMAIN_LABELS[activeLang][item.domain] || '';
+        const inStock = item.qty > 0;
+
+        const badgeHtml = inStock
+          ? `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+               <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+               ${activeLang === 'fr' ? 'En Stock' : 'In Stock'}
+             </span>`
+          : `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200">
+               <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+               ${activeLang === 'fr' ? 'Sur Commande' : 'On Order'}
+             </span>`;
+
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-2xs hover:border-naieCyan-500 transition-all flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5">
+                  <span class="text-[11px] font-bold tracking-wider uppercase px-2 py-0.5 rounded bg-slate-100 text-slate-700">${item.sku}</span>
+                  <span class="text-[11px] font-medium text-slate-500">${item.series || ''}</span>
+                </div>
+                ${badgeHtml}
+              </div>
+
+              <div class="text-[11px] font-semibold text-naieCyan-600 line-clamp-1">${domainName}</div>
+
+              <h3 class="font-display font-bold text-base sm:text-lg text-naieNavy-900 leading-snug">
+                ${name}
+              </h3>
+
+              <p class="text-xs text-slate-600 leading-relaxed line-clamp-2">
+                ${specs}
+              </p>
+            </div>
+
+            <div class="pt-4 mt-5 border-t border-slate-100 flex items-center gap-2">
+              <button type="button" onclick="openSpecsModal('${item.id}')" class="flex-1 py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-naieNavy-900 text-xs font-bold transition-colors cursor-pointer">
+                ${activeLang === 'fr' ? 'Fiche Technique' : 'Tech Specs'}
+              </button>
+              <button type="button" onclick="addToRfq('${item.id}')" class="flex-1 py-2.5 px-3 rounded-xl bg-naieNavy-900 hover:bg-naieCyan-600 text-white text-xs font-bold transition-colors inline-flex items-center justify-center gap-1 cursor-pointer">
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                <span>${activeLang === 'fr' ? 'Ajouter au Devis' : 'Add to RFQ'}</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // ==================== TECHNICAL SPECS MODAL ====================
+    function openSpecsModal(itemId) {
+      const item = getStock().find((x) => x.id === itemId && x.visibility !== 'PRIVATE');
+      if (!item) return;
+
+      document.getElementById('modal-sku').textContent = item.sku;
+      document.getElementById('modal-series').textContent = item.series || 'NAIE Industrial';
+      document.getElementById('modal-title').textContent = activeLang === 'fr' ? item.nameFr : item.nameEn;
+      document.getElementById('modal-domain').textContent = DOMAIN_LABELS[activeLang][item.domain] || '';
+      document.getElementById('modal-specs').textContent = activeLang === 'fr' ? item.specsFr : item.specsEn;
+
+      const badge = document.getElementById('modal-stock-badge');
+
+      if (item.qty > 0) {
+        badge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200';
+        badge.textContent = activeLang === 'fr' ? 'En Stock' : 'In Stock';
+      } else {
+        badge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200';
+        badge.textContent = activeLang === 'fr' ? 'Sur Commande' : 'On Order';
+      }
+
+      document.getElementById('modal-add-rfq-btn').onclick = () => {
+        addToRfq(item.id);
+        closeSpecsModal();
+      };
+
+      document.getElementById('specs-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closeSpecsModal() {
+      document.getElementById('specs-modal').classList.add('hidden');
+    }
+
+    // ==================== NOS CLIENTS & RÉFÉRENCES ====================
+    function setRefSector(sector) {
+      selectedRefSector = sector;
+      document.querySelectorAll('.ref-pill').forEach((btn) => {
+        if (btn.getAttribute('data-sector') === sector) {
+          btn.className = 'ref-pill px-3.5 py-2 rounded-xl text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer';
+        } else {
+          btn.className = 'ref-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer';
+        }
+      });
+      renderReferences();
+    }
+
+    function renderReferences() {
+      const grid = document.getElementById('references-grid');
+      if (!grid) return;
+
+      const filtered = CLIENT_REFERENCES.filter((r) => selectedRefSector === 'all' || r.sector === selectedRefSector);
+
+      grid.innerHTML = filtered.map((ref) => {
+        const sectorLabel = activeLang === 'fr' ? ref.sectorFr : ref.sectorEn;
+        const title = activeLang === 'fr' ? ref.titleFr : ref.titleEn;
+        const equip = activeLang === 'fr' ? ref.equipmentFr : ref.equipmentEn;
+
+        return `
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between space-y-4 hover:border-naieCyan-500 transition-all">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-naieNavy-900 text-white text-[11px] font-bold">${sectorLabel}</span>
+                <span class="text-[11px] font-semibold text-slate-500 inline-flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3 h-3 text-naieCyan-600"></i>
+                  ${ref.location}
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-naieNavy-900 leading-snug">
+                ${title}
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                ${equip}
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-200 flex items-center justify-between">
+              <button type="button" onclick="requestReferenceQuote('${title.replace(/'/g, "\\'")}')" class="text-xs font-bold text-naieCyan-600 hover:text-naieNavy-900 inline-flex items-center gap-1.5 cursor-pointer">
+                <span>${activeLang === 'fr' ? 'Demander une référence / Devis' : 'Request Reference / Quote'}</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function requestReferenceQuote(refTitle) {
+      const contactEl = document.getElementById('contact');
+      const msgBox = document.getElementById('direct-message');
+      if (msgBox) {
+        msgBox.value = activeLang === 'fr'
+          ? `Demande d'information / devis similaire à la référence : ${refTitle}`
+          : `Requesting information / quote similar to reference: ${refTitle}`;
+      }
+      if (contactEl) contactEl.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // ==================== INTERACTIVE RFQ DRAWER ====================
+    function addToRfq(itemId) {
+      const item = getStock().find((x) => x.id === itemId);
+      if (!item) return;
+
+      const existing = rfqCart.find((c) => c.id === itemId);
+      if (existing) {
+        existing.reqQty += 1;
+      } else {
+        rfqCart.push({
+          id: item.id,
+          sku: item.sku,
+          nameFr: item.nameFr,
+          nameEn: item.nameEn,
+          reqQty: 1
+        });
+      }
+
+      updateRfqBadge();
+      renderRfqCart();
+      showToast(activeLang === 'fr'
+        ? `Ajouté au devis : ${item.sku}`
+        : `Added to quote: ${item.sku}`);
+    }
+
+    function updateRfqQty(itemId, delta) {
+      const idx = rfqCart.findIndex((c) => c.id === itemId);
+      if (idx === -1) return;
+      rfqCart[idx].reqQty += delta;
+      if (rfqCart[idx].reqQty <= 0) {
+        rfqCart.splice(idx, 1);
+      }
+      updateRfqBadge();
+      renderRfqCart();
+    }
+
+    function updateRfqBadge() {
+      const total = rfqCart.reduce((acc, item) => acc + item.reqQty, 0);
+      document.getElementById('rfq-badge').textContent = total;
+    }
+
+    function toggleRfqDrawer(open) {
+      const drawer = document.getElementById('rfq-drawer');
+      if (open) {
+        const prof = getClientProfile();
+        const compInput = document.getElementById('rfq-client-company');
+        const contInput = document.getElementById('rfq-client-contact');
+        if (compInput && !compInput.value) compInput.value = prof.company;
+        if (contInput && !contInput.value) contInput.value = prof.contact;
+        renderRfqCart();
+        drawer.classList.remove('hidden');
+      } else {
+        drawer.classList.add('hidden');
+      }
+      lucide.createIcons();
+    }
+
+    function renderRfqCart() {
+      const container = document.getElementById('rfq-items-container');
+      const waBtn = document.getElementById('rfq-wa-direct-btn');
+      if (waBtn) {
+        const waText = rfqCart.length > 0
+          ? `Bonjour NAIE, demande de devis (RFQ) : ${rfqCart.map((i) => `${i.reqQty}x ${i.sku}`).join(', ')}`
+          : 'Bonjour NAIE, je souhaite demander un devis (RFQ).';
+        waBtn.href = `https://wa.me/21699330726?text=${encodeURIComponent(waText)}`;
+      }
+      if (!container) return;
+
+      if (rfqCart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 text-xs text-slate-500 space-y-2">
+            <p>${activeLang === 'fr' ? 'Votre sélection de devis est vide.' : 'Your quote selection is empty.'}</p>
+            <p>${activeLang === 'fr' ? 'Ajoutez des équipements depuis le Magasin NAIE.' : 'Add equipment from the NAIE Store.'}</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = rfqCart.map((item) => {
+        const name = activeLang === 'fr' ? item.nameFr : item.nameEn;
+        return `
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 flex items-center justify-between gap-3">
+            <div>
+              <div class="text-[11px] font-bold text-naieCyan-600">${item.sku}</div>
+              <div class="text-xs font-bold text-naieNavy-900 mt-0.5">${name}</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="updateRfqQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold text-xs hover:bg-slate-100 cursor-pointer">-</button>
+              <span class="w-6 text-center text-xs font-extrabold">${item.reqQty}</span>
+              <button type="button" onclick="updateRfqQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 font-bold text-xs hover:bg-slate-100 cursor-pointer">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function submitRfqCart(event) {
+      event.preventDefault();
+      if (rfqCart.length === 0) {
+        showToast(activeLang === 'fr' ? 'Veuillez ajouter au moins un équipement.' : 'Please add at least one item.');
+        return;
+      }
+
+      const company = document.getElementById('rfq-client-company').value.trim();
+      const contact = document.getElementById('rfq-client-contact').value.trim();
+      const notes = document.getElementById('rfq-client-notes').value.trim();
+      const summary = rfqCart.map((i) => `${i.reqQty}x ${i.sku}`).join(', ') + (notes ? ` — ${notes}` : '');
+
+      const rfqs = getRfqs();
+      rfqs.unshift({
+        id: 'RFQ-2026-' + Math.floor(200 + Math.random() * 799),
+        date: formatTodayDate(),
+        company,
+        contact,
+        items: summary,
+        status: activeLang === 'fr' ? 'Reçu — En cours de chiffrage' : 'Received — Quoting'
+      });
+      saveRfqs(rfqs);
+
+      // Update saved client profile company
+      const prof = getClientProfile();
+      prof.company = company;
+      prof.contact = contact;
+      saveData(STORAGE_KEYS.CLIENT, prof);
+
+      rfqCart = [];
+      updateRfqBadge();
+      toggleRfqDrawer(false);
+      event.target.reset();
+
+      renderClientPortal();
+      renderManagerDashboard();
+      showToast(activeLang === 'fr'
+        ? 'Demande de devis transmise et enregistrée dans l’Espace Client.'
+        : 'Quote request submitted and logged in Client Space.');
+    }
+
+    function submitDirectContactRfq(event) {
+      event.preventDefault();
+      const name = document.getElementById('direct-name').value.trim();
+      const company = document.getElementById('direct-company').value.trim();
+      const message = document.getElementById('direct-message').value.trim();
+
+      const rfqs = getRfqs();
+      rfqs.unshift({
+        id: 'RFQ-2026-' + Math.floor(200 + Math.random() * 799),
+        date: formatTodayDate(),
+        company,
+        contact: name,
+        items: message.slice(0, 90),
+        status: activeLang === 'fr' ? 'Transmis à NAIE' : 'Sent to NAIE'
+      });
+      saveRfqs(rfqs);
+
+      const fb = document.getElementById('direct-feedback');
+      fb.textContent = activeLang === 'fr'
+        ? `Merci ${name}. Votre demande pour ${company} est enregistrée dans l'Espace Client.`
+        : `Thank you ${name}. Your inquiry for ${company} is recorded in the Client Space.`;
+      fb.classList.remove('hidden');
+      event.target.reset();
+
+      renderClientPortal();
+      renderManagerDashboard();
+    }
+
+    // ==================== PORTAL NAVIGATION & ESPACE CLIENT ====================
+    function openPortal(tab) {
+      document.getElementById('portal-overlay').classList.remove('hidden');
+      switchPortalTab(tab);
+      lucide.createIcons();
+    }
+
+    function closePortal() {
+      document.getElementById('portal-overlay').classList.add('hidden');
+    }
+
+    function switchPortalTab(tab) {
+      const clientTabBtn = document.getElementById('tab-client-portal');
+      const mgrTabBtn = document.getElementById('tab-manager-portal');
+      const clientView = document.getElementById('view-client-portal');
+      const mgrView = document.getElementById('view-manager-portal');
+
+      if (tab === 'client') {
+        clientTabBtn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-bold bg-naieCyan-500 text-white transition-colors cursor-pointer inline-flex items-center gap-1.5';
+        mgrTabBtn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-colors cursor-pointer inline-flex items-center gap-1.5';
+        clientView.classList.remove('hidden');
+        mgrView.classList.add('hidden');
+        renderClientPortal();
+      } else {
+        mgrTabBtn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-bold bg-naieGold-500 text-naieNavy-950 transition-colors cursor-pointer inline-flex items-center gap-1.5';
+        clientTabBtn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-colors cursor-pointer inline-flex items-center gap-1.5';
+        mgrView.classList.remove('hidden');
+        clientView.classList.add('hidden');
+        renderManagerDashboard();
+      }
+      lucide.createIcons();
+    }
+
+    function switchClientSubtab(sub) {
+      const btnRfq = document.getElementById('client-subtab-rfq');
+      const btnSav = document.getElementById('client-subtab-sav');
+      const panelRfq = document.getElementById('client-panel-rfq');
+      const panelSav = document.getElementById('client-panel-sav');
+
+      if (sub === 'rfq') {
+        btnRfq.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer inline-flex items-center gap-2';
+        btnSav.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer inline-flex items-center gap-2';
+        panelRfq.classList.remove('hidden');
+        panelSav.classList.add('hidden');
+      } else {
+        btnSav.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer inline-flex items-center gap-2';
+        btnRfq.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer inline-flex items-center gap-2';
+        panelSav.classList.remove('hidden');
+        panelRfq.classList.add('hidden');
+      }
+    }
+
+    function saveClientProfile(event) {
+      event.preventDefault();
+      const profile = {
+        company: document.getElementById('prof-company').value.trim(),
+        contact: document.getElementById('prof-contact').value.trim(),
+        sector: document.getElementById('prof-sector').value
+      };
+      saveData(STORAGE_KEYS.CLIENT, profile);
+      renderClientPortal();
+      showToast(activeLang === 'fr' ? 'Profil société mis à jour.' : 'Company profile updated.');
+    }
+
+    function submitSavTicket(event) {
+      event.preventDefault();
+      const prof = getClientProfile();
+      const domain = document.getElementById('sav-domain').value;
+      const urgency = document.getElementById('sav-urgency').value;
+      const notes = document.getElementById('sav-notes').value.trim();
+
+      const savs = getSavs();
+      savs.unshift({
+        id: 'SAV-2026-' + Math.floor(400 + Math.random() * 599),
+        date: formatTodayDate(),
+        company: prof.company,
+        domain,
+        urgency,
+        notes,
+        status: activeLang === 'fr' ? 'Ticket SAV ouvert' : 'Service Ticket Open'
+      });
+      saveSavs(savs);
+
+      event.target.reset();
+      renderClientPortal();
+      renderManagerDashboard();
+      showToast(activeLang === 'fr' ? 'Ticket d’intervention SAV enregistré.' : 'Maintenance ticket submitted.');
+    }
+
+    function renderClientPortal() {
+      const prof = getClientProfile();
+      const compEl = document.getElementById('prof-company');
+      const contEl = document.getElementById('prof-contact');
+      const secEl = document.getElementById('prof-sector');
+      const welcomeEl = document.getElementById('client-welcome-title');
+
+      if (compEl) compEl.value = prof.company;
+      if (contEl) contEl.value = prof.contact;
+      if (secEl) secEl.value = prof.sector;
+      if (welcomeEl) {
+        welcomeEl.textContent = activeLang === 'fr'
+          ? `Espace Client — ${prof.company}`
+          : `Client Space — ${prof.company}`;
+      }
+
+      const rfqs = getRfqs();
+      const savs = getSavs();
+
+      const rfqCountBadge = document.getElementById('badge-client-rfq-count');
+      const savCountBadge = document.getElementById('badge-client-sav-count');
+      if (rfqCountBadge) rfqCountBadge.textContent = rfqs.length;
+      if (savCountBadge) savCountBadge.textContent = savs.length;
+
+      const rfqTbody = document.getElementById('client-rfq-tbody');
+      if (rfqTbody) {
+        rfqTbody.innerHTML = rfqs.map((r) => `
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-extrabold text-naieNavy-900 whitespace-nowrap">${r.id}</td>
+            <td class="py-3 px-4 text-slate-500 whitespace-nowrap">${r.date}</td>
+            <td class="py-3 px-4 font-semibold text-slate-800">${r.company}</td>
+            <td class="py-3 px-4 text-slate-700">${r.items}</td>
+            <td class="py-3 px-4 whitespace-nowrap">
+              <span class="px-2.5 py-1 rounded-full bg-naieCyan-50 text-naieCyan-600 border border-sky-200 text-[11px] font-bold">
+                ${r.status}
+              </span>
+            </td>
+          </tr>
+        `).join('');
+      }
+
+      const savTbody = document.getElementById('client-sav-tbody');
+      if (savTbody) {
+        savTbody.innerHTML = savs.map((s) => `
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-extrabold text-naieNavy-900 whitespace-nowrap">
+              <div>${s.id}</div>
+              <div class="text-[11px] font-normal text-slate-400">${s.date}</div>
+            </td>
+            <td class="py-3 px-4">
+              <div class="font-bold text-slate-800">${s.domain}</div>
+              <div class="text-[11px] font-semibold text-amber-700">${s.urgency}</div>
+            </td>
+            <td class="py-3 px-4 text-slate-600">${s.notes}</td>
+            <td class="py-3 px-4 whitespace-nowrap">
+              <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">
+                ${s.status}
+              </span>
+            </td>
+          </tr>
+        `).join('');
+      }
+    }
+
+    // ==================== ESPACE DIRECTEUR (MANAGER STOCK & OPERATIONS) ====================
+    function unlockManagerPortal(event) {
+      event.preventDefault();
+      const pin = document.getElementById('manager-pin-input').value.trim();
+      const err = document.getElementById('manager-pin-error');
+      if (pin === '2034') {
+        setManagerAuthenticated(true);
+        err.classList.add('hidden');
+        document.getElementById('manager-pin-input').value = '';
+        renderManagerDashboard();
+        showToast(activeLang === 'fr' ? 'Espace Directeur déverrouillé.' : 'Director Space unlocked.');
+      } else {
+        err.textContent = activeLang === 'fr'
+          ? 'Code PIN incorrect. Veuillez vérifier votre accès.'
+          : 'Incorrect PIN code. Please verify your credentials.';
+        err.classList.remove('hidden');
+      }
+    }
+
+    function logoutManagerPortal() {
+      setManagerAuthenticated(false);
+      renderManagerDashboard();
+      showToast(activeLang === 'fr' ? 'Session Directeur verrouillée.' : 'Director session locked.');
+    }
+
+    function switchManagerSubtab(sub) {
+      const btnStock = document.getElementById('mgr-subtab-stock');
+      const btnOps = document.getElementById('mgr-subtab-ops');
+      const panelStock = document.getElementById('mgr-panel-stock');
+      const panelOps = document.getElementById('mgr-panel-ops');
+
+      if (sub === 'stock') {
+        btnStock.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer inline-flex items-center gap-2';
+        btnOps.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer inline-flex items-center gap-2';
+        panelStock.classList.remove('hidden');
+        panelOps.classList.add('hidden');
+      } else {
+        btnOps.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-naieNavy-900 text-white transition-colors cursor-pointer inline-flex items-center gap-2';
+        btnStock.className = 'px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer inline-flex items-center gap-2';
+        panelOps.classList.remove('hidden');
+        panelStock.classList.add('hidden');
+      }
+    }
+
+    function adjustStockQty(itemId, delta) {
+      const stock = getStock();
+      const item = stock.find((x) => x.id === itemId);
+      if (!item) return;
+      item.qty = Math.max(0, item.qty + delta);
+      saveStock(stock);
+      renderManagerDashboard();
+      renderMagasin();
+    }
+
+    function setDirectStockQty(itemId, rawVal) {
+      const val = Math.max(0, parseInt(rawVal, 10) || 0);
+      const stock = getStock();
+      const item = stock.find((x) => x.id === itemId);
+      if (!item) return;
+      item.qty = val;
+      saveStock(stock);
+      renderManagerDashboard();
+      renderMagasin();
+    }
+
+    function deleteStockItem(itemId) {
+      const stock = getStock().filter((x) => x.id !== itemId);
+      saveStock(stock);
+      renderManagerDashboard();
+      renderMagasin();
+      showToast(activeLang === 'fr' ? 'Référence retirée du catalogue.' : 'Item removed from catalog.');
+    }
+
+    function addNewStockProduct(event) {
+      event.preventDefault();
+      const sku = document.getElementById('new-prod-sku').value.trim().toUpperCase();
+      const series = document.getElementById('new-prod-series').value.trim();
+      const domain = document.getElementById('new-prod-domain').value;
+      const qty = Math.max(0, parseInt(document.getElementById('new-prod-qty').value, 10) || 0);
+      const visibility = document.getElementById('new-prod-vis').value;
+      const nameFr = document.getElementById('new-prod-name-fr').value.trim();
+      const nameEn = document.getElementById('new-prod-name-en').value.trim();
+      const specsFr = document.getElementById('new-prod-specs-fr').value.trim();
+      const specsEn = document.getElementById('new-prod-specs-en').value.trim();
+
+      const stock = getStock();
+      stock.unshift({
+        id: 'eq-' + Date.now(),
+        sku,
+        series,
+        domain,
+        nameFr,
+        nameEn,
+        specsFr,
+        specsEn,
+        qty,
+        visibility
+      });
+      saveStock(stock);
+      event.target.reset();
+      renderManagerDashboard();
+      renderMagasin();
+      showToast(activeLang === 'fr'
+        ? `Équipement ${sku} ajouté au stock.`
+        : `Equipment ${sku} added to stock.`);
+    }
+
+    function toggleStockVisibility(itemId) {
+      const stock = getStock();
+      const item = stock.find((x) => x.id === itemId);
+      if (!item) return;
+      item.visibility = item.visibility === 'PRIVATE' ? 'PUBLIC' : 'PRIVATE';
+      saveStock(stock);
+      renderManagerDashboard();
+      renderMagasin();
+    }
+
+    function updateRequestStatus(type, id, newStatus) {
+      if (type === 'RFQ') {
+        const list = getRfqs();
+        const found = list.find((r) => r.id === id);
+        if (found) found.status = newStatus;
+        saveRfqs(list);
+      } else {
+        const list = getSavs();
+        const found = list.find((s) => s.id === id);
+        if (found) found.status = newStatus;
+        saveSavs(list);
+      }
+      renderClientPortal();
+      renderManagerDashboard();
+      showToast(activeLang === 'fr' ? `Statut ${id} mis à jour.` : `Status for ${id} updated.`);
+    }
+
+    function renderManagerDashboard() {
+      const lockScreen = document.getElementById('manager-lock-screen');
+      const dashContent = document.getElementById('manager-dashboard-content');
+      if (!lockScreen || !dashContent) return;
+
+      if (!isManagerAuthenticated()) {
+        lockScreen.classList.remove('hidden');
+        dashContent.classList.add('hidden');
+        return;
+      }
+
+      lockScreen.classList.add('hidden');
+      dashContent.classList.remove('hidden');
+
+      const stock = getStock();
+      const rfqs = getRfqs();
+      const savs = getSavs();
+
+      const totalUnits = stock.reduce((acc, s) => acc + s.qty, 0);
+      const outOfStock = stock.filter((s) => s.qty === 0).length;
+
+      document.getElementById('kpi-total-refs').textContent = stock.length;
+      document.getElementById('kpi-total-units').textContent = totalUnits;
+      document.getElementById('kpi-out-stock').textContent = outOfStock;
+      document.getElementById('kpi-total-reqs').textContent = rfqs.length + savs.length;
+
+      // Filter Manager Inventory Table
+      const q = (document.getElementById('mgr-stock-search')?.value || '').toLowerCase().trim();
+      const domF = document.getElementById('mgr-stock-domain-filter')?.value || 'all';
+
+      const visibleStock = stock.filter((item) => {
+        if (domF !== 'all' && item.domain !== domF) return false;
+        if (q) {
+          const hay = `${item.sku} ${item.series || ''} ${item.nameFr} ${item.nameEn}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const tbody = document.getElementById('manager-stock-tbody');
+      tbody.innerHTML = visibleStock.map((item) => {
+        const name = activeLang === 'fr' ? item.nameFr : item.nameEn;
+        const domainName = DOMAIN_LABELS[activeLang][item.domain] || '';
+        const isPrivate = item.visibility === 'PRIVATE';
+        const statusPill = item.qty > 0
+          ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 font-bold text-[11px]">${activeLang === 'fr' ? 'En Stock' : 'In Stock'}</span>`
+          : `<span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200 font-bold text-[11px]">${activeLang === 'fr' ? 'Sur Commande' : 'On Order'}</span>`;
+        const visBtn = `<button type="button" onclick="toggleStockVisibility('${item.id}')" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold border cursor-pointer ${isPrivate ? 'bg-slate-200 text-slate-700 border-slate-300' : 'bg-naieCyan-50 text-naieCyan-600 border-sky-200'}">${isPrivate ? 'Privé' : 'Public'}</button>`;
+
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-bold text-naieNavy-900 whitespace-nowrap">${item.sku}</td>
+            <td class="py-3 px-4">
+              <div class="font-semibold text-slate-800">${name}</div>
+              <div class="text-[11px] text-slate-400">${item.series || ''}</div>
+            </td>
+            <td class="py-3 px-4 text-slate-500">${domainName}</td>
+            <td class="py-3 px-4 whitespace-nowrap">${statusPill}</td>
+            <td class="py-3 px-4 whitespace-nowrap">${visBtn}</td>
+            <td class="py-3 px-4">
+              <div class="flex items-center justify-center gap-1.5">
+                <button type="button" onclick="adjustStockQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-rose-100 text-slate-800 font-extrabold cursor-pointer">-</button>
+                <input type="number" min="0" value="${item.qty}" onchange="setDirectStockQty('${item.id}', this.value)" class="w-12 text-center py-1 bg-white border border-slate-300 rounded-lg font-extrabold text-xs text-naieNavy-900" />
+                <button type="button" onclick="adjustStockQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-slate-100 hover:bg-emerald-100 text-slate-800 font-extrabold cursor-pointer">+</button>
+              </div>
+            </td>
+            <td class="py-3 px-4 text-right whitespace-nowrap">
+              <button type="button" onclick="deleteStockItem('${item.id}')" title="Supprimer" class="p-1.5 rounded-lg text-slate-400 hover:text-naieCrimson-600 hover:bg-rose-50 transition-colors cursor-pointer">
+                <i data-lucide="trash-2" class="w-4 h-4"></i>
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      // Incoming RFQ & SAV Operations Table
+      const opsTbody = document.getElementById('manager-ops-tbody');
+      const combinedOps = [
+        ...rfqs.map((r) => ({ id: r.id, type: 'RFQ', company: r.company, details: r.items, status: r.status })),
+        ...savs.map((s) => ({ id: s.id, type: 'SAV', company: s.company, details: `${s.domain} (${s.urgency}) — ${s.notes}`, status: s.status }))
+      ];
+
+      opsTbody.innerHTML = combinedOps.map((op) => {
+        const badge = op.type === 'RFQ'
+          ? `<span class="px-2 py-0.5 rounded bg-naieCyan-50 text-naieCyan-600 font-extrabold text-[10px]">RFQ</span>`
+          : `<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-extrabold text-[10px]">SAV</span>`;
+
+        const options = op.type === 'RFQ'
+          ? ['En cours d’étude', 'Devis envoyé', 'Commande confirmée', 'Clôturé']
+          : ['Ticket SAV ouvert', 'Intervention planifiée', 'Technicien sur site', 'Résolu'];
+
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-extrabold text-naieNavy-900 whitespace-nowrap">${op.id}</td>
+            <td class="py-3 px-4 whitespace-nowrap">${badge}</td>
+            <td class="py-3 px-4 font-semibold text-slate-800">${op.company}</td>
+            <td class="py-3 px-4 text-slate-600">${op.details}</td>
+            <td class="py-3 px-4 whitespace-nowrap">
+              <select onchange="updateRequestStatus('${op.type}', '${op.id}', this.value)" class="px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg text-xs font-semibold text-naieNavy-900">
+                ${options.map((opt) => `<option value="${opt}" ${op.status === opt ? 'selected' : ''}>${opt}</option>`).join('')}
+              </select>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // ==================== INITIALIZE APPLICATION ====================
+    document.addEventListener('DOMContentLoaded', () => {
+      updateHeaderManagerIndicator();
+      switchLang('fr');
+      renderMagasin();
+      renderReferences();
+      renderClientPortal();
+      renderManagerDashboard();
+      if (window.location.hash === '#directeur') {
+        openPortal('manager');
+      }
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
